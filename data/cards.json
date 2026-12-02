@@ -1,0 +1,536 @@
+[
+  {
+	"id": "crayon_poke",
+	"name": "蜡笔戳戳",
+	"type": "attack",
+	"rarity": "starter",
+	"target": "enemy",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 6
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 9
+	  }
+	],
+	"short_desc": "伤害 6",
+	"upgraded_short_desc": "伤害 9",
+	"art": "res://assets/art/cards/card_crayon_poke.png"
+  },
+  {
+	"id": "eraser_guard",
+	"name": "橡皮护盾",
+	"type": "skill",
+	"rarity": "starter",
+	"target": "self",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "block",
+		"amount": 5
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "block",
+		"amount": 8
+	  }
+	],
+	"short_desc": "格挡 5",
+	"upgraded_short_desc": "格挡 8",
+	"art": "res://assets/art/cards/card_eraser_guard.png"
+  },
+  {
+	"id": "doodle_bonk",
+	"name": "涂鸦重击",
+	"type": "attack",
+	"rarity": "starter",
+	"target": "enemy",
+	"cost": 2,
+	"upgraded_cost": 2,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 8
+	  },
+	  {
+		"op": "vulnerable",
+		"amount": 2
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 10
+	  },
+	  {
+		"op": "vulnerable",
+		"amount": 3
+	  }
+	],
+	"short_desc": "伤害 8 / 易伤 2",
+	"upgraded_short_desc": "伤害 10 / 易伤 3",
+	"art": "res://assets/art/cards/card_doodle_bonk.png"
+  },
+  {
+	"id": "tape_patch",
+	"name": "胶带修补",
+	"type": "skill",
+	"rarity": "starter",
+	"target": "self",
+	"cost": 0,
+	"upgraded_cost": 0,
+	"exhaust": true,
+	"effects": [
+	  {
+		"op": "block",
+		"amount": 4
+	  },
+	  {
+		"op": "energy",
+		"amount": 1
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "block",
+		"amount": 6
+	  },
+	  {
+		"op": "energy",
+		"amount": 1
+	  }
+	],
+	"short_desc": "格挡 4 / 能量 +1",
+	"upgraded_short_desc": "格挡 6 / 能量 +1",
+	"art": "res://assets/art/cards/card_tape_patch.png"
+  },
+  {
+	"id": "double_scribble",
+	"name": "连环涂鸦",
+	"type": "attack",
+	"rarity": "common",
+	"target": "enemy",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 4,
+		"hits": 2
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 6,
+		"hits": 2
+	  }
+	],
+	"short_desc": "伤害 4×2",
+	"upgraded_short_desc": "伤害 6×2",
+	"art": "res://assets/art/cards/card_double_scribble.png"
+  },
+  {
+	"id": "paper_plane",
+	"name": "纸飞机",
+	"type": "attack",
+	"rarity": "common",
+	"target": "enemy",
+	"cost": 0,
+	"upgraded_cost": 0,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 4
+	  },
+	  {
+		"op": "draw",
+		"amount": 1
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 6
+	  },
+	  {
+		"op": "draw",
+		"amount": 1
+	  }
+	],
+	"short_desc": "伤害 4 / 抽 1 牌",
+	"upgraded_short_desc": "伤害 6 / 抽 1 牌",
+	"art": "res://assets/art/cards/card_paper_plane.png"
+  },
+  {
+	"id": "rainbow_splash",
+	"name": "彩虹泼墨",
+	"type": "attack",
+	"rarity": "uncommon",
+	"target": "all_enemies",
+	"cost": 2,
+	"upgraded_cost": 2,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 10
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 14
+	  }
+	],
+	"short_desc": "全体伤害 10",
+	"upgraded_short_desc": "全体伤害 14",
+	"art": "res://assets/art/cards/card_rainbow_splash.png"
+  },
+  {
+	"id": "chalk_boom",
+	"name": "粉笔爆弹",
+	"type": "attack",
+	"rarity": "common",
+	"target": "enemy",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 7,
+		"vulnerable_bonus": 5
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 9,
+		"vulnerable_bonus": 7
+	  }
+	],
+	"short_desc": "伤害 7 / 易伤时 +5",
+	"upgraded_short_desc": "伤害 9 / 易伤时 +7",
+	"art": "res://assets/art/cards/card_chalk_boom.png"
+  },
+  {
+	"id": "spiral_dash",
+	"name": "旋风画圈",
+	"type": "attack",
+	"rarity": "common",
+	"target": "all_enemies",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 5
+	  },
+	  {
+		"op": "block",
+		"amount": 4
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 8
+	  },
+	  {
+		"op": "block",
+		"amount": 6
+	  }
+	],
+	"short_desc": "全体伤害 5 / 格挡 4",
+	"upgraded_short_desc": "全体伤害 8 / 格挡 6",
+	"art": "res://assets/art/cards/card_spiral_dash.png"
+  },
+  {
+	"id": "meteor_crayon",
+	"name": "巨笔坠击",
+	"type": "attack",
+	"rarity": "rare",
+	"target": "enemy",
+	"cost": 3,
+	"upgraded_cost": 3,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "damage",
+		"amount": 22
+	  },
+	  {
+		"op": "weak",
+		"amount": 2
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "damage",
+		"amount": 28
+	  },
+	  {
+		"op": "weak",
+		"amount": 3
+	  }
+	],
+	"short_desc": "伤害 22 / 虚弱 2",
+	"upgraded_short_desc": "伤害 28 / 虚弱 3",
+	"art": "res://assets/art/cards/card_meteor_crayon.png"
+  },
+  {
+	"id": "blanket_fort",
+	"name": "画纸堡垒",
+	"type": "skill",
+	"rarity": "uncommon",
+	"target": "self",
+	"cost": 2,
+	"upgraded_cost": 2,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "block",
+		"amount": 13
+	  },
+	  {
+		"op": "next_draw",
+		"amount": 1
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "block",
+		"amount": 17
+	  },
+	  {
+		"op": "next_draw",
+		"amount": 1
+	  }
+	],
+	"short_desc": "格挡 13 / 下回合抽 +1",
+	"upgraded_short_desc": "格挡 17 / 下回合抽 +1",
+	"art": "res://assets/art/cards/card_blanket_fort.png"
+  },
+  {
+	"id": "milk_tea",
+	"name": "草莓奶茶",
+	"type": "skill",
+	"rarity": "uncommon",
+	"target": "self",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": true,
+	"effects": [
+	  {
+		"op": "heal",
+		"amount": 6
+	  },
+	  {
+		"op": "draw",
+		"amount": 1
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "heal",
+		"amount": 9
+	  },
+	  {
+		"op": "draw",
+		"amount": 2
+	  }
+	],
+	"short_desc": "回复 6 / 抽 1 牌",
+	"upgraded_short_desc": "回复 9 / 抽 2 牌",
+	"art": "res://assets/art/cards/card_milk_tea.png"
+  },
+  {
+	"id": "quick_sketch",
+	"name": "灵感速写",
+	"type": "skill",
+	"rarity": "common",
+	"target": "self",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "draw",
+		"amount": 3
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "draw",
+		"amount": 4
+	  }
+	],
+	"short_desc": "抽 3 牌",
+	"upgraded_short_desc": "抽 4 牌",
+	"art": "res://assets/art/cards/card_quick_sketch.png"
+  },
+  {
+	"id": "glitter_dust",
+	"name": "亮片撒撒",
+	"type": "skill",
+	"rarity": "common",
+	"target": "all_enemies",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "weak",
+		"amount": 2
+	  },
+	  {
+		"op": "block",
+		"amount": 6
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "weak",
+		"amount": 3
+	  },
+	  {
+		"op": "block",
+		"amount": 9
+	  }
+	],
+	"short_desc": "全体虚弱 2 / 格挡 6",
+	"upgraded_short_desc": "全体虚弱 3 / 格挡 9",
+	"art": "res://assets/art/cards/card_glitter_dust.png"
+  },
+  {
+	"id": "sticker_cheer",
+	"name": "贴纸加油",
+	"type": "skill",
+	"rarity": "uncommon",
+	"target": "self",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "strength",
+		"amount": 1
+	  },
+	  {
+		"op": "block",
+		"amount": 5
+	  },
+	  {
+		"op": "draw",
+		"amount": 1
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "strength",
+		"amount": 2
+	  },
+	  {
+		"op": "block",
+		"amount": 7
+	  },
+	  {
+		"op": "draw",
+		"amount": 1
+	  }
+	],
+	"short_desc": "力量 +1  格挡 5 / 抽 1 牌",
+	"upgraded_short_desc": "力量 +2  格挡 7 / 抽 1 牌",
+	"art": "res://assets/art/cards/card_sticker_cheer.png"
+  },
+  {
+	"id": "crayon_boost",
+	"name": "彩笔附魔",
+	"type": "power",
+	"rarity": "uncommon",
+	"target": "self",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "strength",
+		"amount": 2
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "strength",
+		"amount": 3
+	  }
+	],
+	"short_desc": "力量 +2",
+	"upgraded_short_desc": "力量 +3",
+	"art": "res://assets/art/cards/card_crayon_boost.png"
+  },
+  {
+	"id": "doodle_aura",
+	"name": "涂鸦结界",
+	"type": "power",
+	"rarity": "uncommon",
+	"target": "self",
+	"cost": 1,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "end_block",
+		"amount": 4
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "end_block",
+		"amount": 6
+	  }
+	],
+	"short_desc": "回合末格挡 +4",
+	"upgraded_short_desc": "回合末格挡 +6",
+	"art": "res://assets/art/cards/card_doodle_aura.png"
+  },
+  {
+	"id": "star_inspiration",
+	"name": "星光灵感",
+	"type": "power",
+	"rarity": "rare",
+	"target": "self",
+	"cost": 2,
+	"upgraded_cost": 1,
+	"exhaust": false,
+	"effects": [
+	  {
+		"op": "turn_energy",
+		"amount": 1
+	  }
+	],
+	"upgraded_effects": [
+	  {
+		"op": "turn_energy",
+		"amount": 1
+	  }
+	],
+	"short_desc": "每回合能量 +1",
+	"upgraded_short_desc": "每回合能量 +1",
+	"art": "res://assets/art/cards/card_star_inspiration.png"
+  }
+]

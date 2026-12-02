@@ -1,0 +1,10 @@
+# Godot 4 cache
+.godot/
+
+# macOS
+.DS_Store
+
+# Temporary & QA import metadata
+qa_shots/*.import
+*.tmp
+*.log

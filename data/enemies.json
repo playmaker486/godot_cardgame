@@ -1,0 +1,236 @@
+{
+  "enemies": [
+    {
+      "id": "enemy_slime",
+      "name": "颜料团子",
+      "rank": "normal",
+      "hp": 30,
+      "art": "res://assets/art/sprites/enemy_slime.png",
+      "intents": [
+        [
+          {
+            "op": "damage",
+            "amount": 7
+          }
+        ],
+        [
+          {
+            "op": "block",
+            "amount": 6
+          },
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 9
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_scissors",
+      "name": "剪刀小恶魔",
+      "rank": "normal",
+      "hp": 34,
+      "art": "res://assets/art/sprites/enemy_scissors.png",
+      "intents": [
+        [
+          {
+            "op": "damage",
+            "amount": 5,
+            "hits": 2
+          }
+        ],
+        [
+          {
+            "op": "weak",
+            "amount": 2
+          },
+          {
+            "op": "damage",
+            "amount": 5
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 11
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_eraser",
+      "name": "橡皮骑士",
+      "rank": "normal",
+      "hp": 42,
+      "art": "res://assets/art/sprites/enemy_eraser.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 8
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 12
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 8
+          },
+          {
+            "op": "block",
+            "amount": 5
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_origami",
+      "name": "折纸猫妖",
+      "rank": "elite",
+      "hp": 66,
+      "art": "res://assets/art/sprites/enemy_origami.png",
+      "intents": [
+        [
+          {
+            "op": "vulnerable",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 8
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 7,
+            "hits": 2
+          }
+        ],
+        [
+          {
+            "op": "strength",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 10
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 16
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_boss",
+      "name": "黑笔涂鸦魔王",
+      "rank": "boss",
+      "hp": 105,
+      "art": "res://assets/art/sprites/enemy_boss.png",
+      "intents": [
+        [
+          {
+            "op": "weak",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 12
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 14
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 6,
+            "hits": 3
+          }
+        ],
+        [
+          {
+            "op": "strength",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 15
+          }
+        ]
+      ]
+    }
+  ],
+  "encounters": {
+    "1": {
+      "battle": [
+        [
+          "enemy_slime"
+        ],
+        [
+          "enemy_scissors"
+        ]
+      ]
+    },
+    "2": {
+      "battle": [
+        [
+          "enemy_eraser"
+        ],
+        [
+          "enemy_slime",
+          "enemy_slime"
+        ]
+      ]
+    },
+    "3": {
+      "battle": [
+        [
+          "enemy_eraser"
+        ],
+        [
+          "enemy_slime",
+          "enemy_slime"
+        ]
+      ]
+    },
+    "4": {
+      "battle": [
+        [
+          "enemy_scissors",
+          "enemy_slime"
+        ]
+      ],
+      "elite": [
+        [
+          "enemy_origami"
+        ]
+      ]
+    },
+    "7": {
+      "boss": [
+        [
+          "enemy_boss"
+        ]
+      ]
+    }
+  }
+}

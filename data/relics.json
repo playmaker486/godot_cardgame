@@ -1,0 +1,57 @@
+[
+  {
+    "id": "sticker_star",
+    "name": "星星贴纸",
+    "short_desc": "首回合抽 +1",
+    "trigger": "opening",
+    "effect": {
+      "op": "draw",
+      "amount": 1
+    },
+    "interval": 1
+  },
+  {
+    "id": "sticker_crayon_box",
+    "name": "迷你蜡笔盒",
+    "short_desc": "开战力量 +1",
+    "trigger": "opening",
+    "effect": {
+      "op": "strength",
+      "amount": 1
+    },
+    "interval": 1
+  },
+  {
+    "id": "sticker_eraser_crumb",
+    "name": "橡皮屑护符",
+    "short_desc": "开战格挡 6",
+    "trigger": "opening",
+    "effect": {
+      "op": "block",
+      "amount": 6
+    },
+    "interval": 1
+  },
+  {
+    "id": "sticker_strawberry",
+    "name": "草莓糖果",
+    "short_desc": "胜利回复 6",
+    "trigger": "victory",
+    "effect": {
+      "op": "heal",
+      "amount": 6
+    },
+    "interval": 1
+  },
+  {
+    "id": "sticker_clover",
+    "name": "四叶草印章",
+    "short_desc": "每 4 张牌格挡 3",
+    "trigger": "card_played",
+    "effect": {
+      "op": "block",
+      "amount": 3
+    },
+    "interval": 4
+  }
+]
