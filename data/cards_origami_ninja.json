@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "on_strike",
+    "class_id": "origami_ninja",
+    "name": "纸刃轻切",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "on_defend",
+    "class_id": "origami_ninja",
+    "name": "纸衣护身",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8",
+    "exhaust": false
+  },
+  {
+    "id": "on_neutralize",
+    "class_id": "origami_ninja",
+    "name": "钝化折角",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 3
+      },
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害3 / 虚弱1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 4
+      },
+      {
+        "op": "weak",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害4 / 虚弱2",
+    "exhaust": false
+  },
+  {
+    "id": "on_survivor",
+    "class_id": "origami_ninja",
+    "name": "弃尾脱身",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 8
+      },
+      {
+        "op": "discard_random",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡8 / 随机弃牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 11
+      },
+      {
+        "op": "discard_random",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡11 / 随机弃牌1",
+    "exhaust": false
+  },
+  {
+    "id": "on_darts",
+    "class_id": "origami_ninja",
+    "name": "裁纸飞镖",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "add_card",
+        "amount": 3,
+        "count": 3,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "获得3纸飞镖",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "add_card",
+        "amount": 4,
+        "count": 4,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "获得4纸飞镖",
+    "exhaust": false
+  },
+  {
+    "id": "on_prick",
+    "class_id": "origami_ninja",
+    "name": "毒尖针",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_poison_bottle.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      },
+      {
+        "op": "poison",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害5 / 剧毒3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "poison",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害7 / 剧毒4",
+    "exhaust": false
+  },
+  {
+    "id": "on_tuck",
+    "class_id": "origami_ninja",
+    "name": "暗袋",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 6
+      },
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡6 / 获得1纸飞镖",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      },
+      {
+        "op": "add_card",
+        "amount": 2,
+        "count": 2,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8 / 获得2纸飞镖",
+    "exhaust": false
+  },
+  {
+    "id": "on_fan",
+    "class_id": "origami_ninja",
+    "name": "扇面横扫",
+    "type": "attack",
+    "rarity": "common",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_paper_plane.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害5 / 抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害7 / 抽牌1",
+    "exhaust": false
+  },
+  {
+    "id": "on_feint",
+    "class_id": "origami_ninja",
+    "name": "袖里藏刀",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_sly_wink.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      }
+    ],
+    "keywords": [
+      "sly"
+    ],
+    "short_desc": "伤害7",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      }
+    ],
+    "upgraded_keywords": [
+      "sly"
+    ],
+    "upgraded_short_desc": "伤害10",
+    "exhaust": false
+  },
+  {
+    "id": "on_cycle",
+    "class_id": "origami_ninja",
+    "name": "抖袖换纸",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_sly_wink.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      },
+      {
+        "op": "discard_random",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "抽牌3 / 随机弃牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 4
+      },
+      {
+        "op": "discard_random",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "抽牌4 / 随机弃牌1",
+    "exhaust": false
+  },
+  {
+    "id": "on_vial",
+    "class_id": "origami_ninja",
+    "name": "浸墨",
+    "type": "skill",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_poison_bottle.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "poison",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "剧毒5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "poison",
+        "amount": 7
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "剧毒7",
+    "exhaust": false
+  },
+  {
+    "id": "on_sidestep",
+    "class_id": "origami_ninja",
+    "name": "踏折痕",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_spiral_dash.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 3
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡3 / 抽牌1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 5
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡5 / 抽牌1",
+    "exhaust": false
+  },
+  {
+    "id": "on_flutter",
+    "class_id": "origami_ninja",
+    "name": "蝶翼三折",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 3,
+        "hits": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害3×3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "hits": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害4×3",
+    "exhaust": false
+  },
+  {
+    "id": "on_cowl",
+    "class_id": "origami_ninja",
+    "name": "藏风兜帽",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 7
+      },
+      {
+        "op": "next_draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡7 / 下回合额外抽1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 9
+      },
+      {
+        "op": "next_draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡9 / 下回合额外抽1",
+    "exhaust": false
+  },
+  {
+    "id": "on_vanish",
+    "class_id": "origami_ninja",
+    "name": "障眼纸烟",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_glitter_dust.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "weak",
+        "amount": 1
+      },
+      {
+        "op": "poison",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：虚弱1 / 剧毒2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "weak",
+        "amount": 2
+      },
+      {
+        "op": "poison",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：虚弱2 / 剧毒3",
+    "exhaust": false
+  },
+  {
+    "id": "on_toxin",
+    "class_id": "origami_ninja",
+    "name": "瓶底沉毒",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_poison_bottle.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "multiply_poison",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "剧毒倍率2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "multiply_poison",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "剧毒倍率3",
+    "exhaust": true
+  },
+  {
+    "id": "on_needlework",
+    "class_id": "origami_ninja",
+    "name": "针脚练习",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "accuracy",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "飞镖增伤4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "accuracy",
+        "amount": 6
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "飞镖增伤6",
+    "exhaust": false
+  },
+  {
+    "id": "on_slip",
+    "class_id": "origami_ninja",
+    "name": "滑过书脊",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      },
+      {
+        "op": "blur",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5 / 保留格挡回合1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      },
+      {
+        "op": "blur",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8 / 保留格挡回合1",
+    "exhaust": false
+  },
+  {
+    "id": "on_backflip",
+    "class_id": "origami_ninja",
+    "name": "反折空翻",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_spiral_dash.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5 / 抽牌2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8 / 抽牌2",
+    "exhaust": false
+  },
+  {
+    "id": "on_hidden",
+    "class_id": "origami_ninja",
+    "name": "袖底连发",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "add_card",
+        "amount": 2,
+        "count": 2,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "short_desc": "获得2纸飞镖",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "add_card",
+        "amount": 3,
+        "count": 3,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "upgraded_short_desc": "获得3纸飞镖",
+    "exhaust": true
+  },
+  {
+    "id": "on_dew",
+    "class_id": "origami_ninja",
+    "name": "毒露",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_poison_bottle.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "noxious_fumes",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "回合初全敌剧毒2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "noxious_fumes",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "回合初全敌剧毒3",
+    "exhaust": false
+  },
+  {
+    "id": "on_counter",
+    "class_id": "origami_ninja",
+    "name": "纸影反击",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_sly_wink.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 12
+      },
+      {
+        "op": "block",
+        "amount": 4
+      }
+    ],
+    "keywords": [
+      "sly"
+    ],
+    "short_desc": "伤害12 / 格挡4",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 16
+      },
+      {
+        "op": "block",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [
+      "sly"
+    ],
+    "upgraded_short_desc": "伤害16 / 格挡4",
+    "exhaust": false
+  },
+  {
+    "id": "on_lightfoot",
+    "class_id": "origami_ninja",
+    "name": "薄纸步",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "dexterity",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "敏捷2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "dexterity",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "敏捷3",
+    "exhaust": false
+  },
+  {
+    "id": "on_breath",
+    "class_id": "origami_ninja",
+    "name": "蓄气折纸",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_quick_sketch.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "next_energy",
+        "amount": 2
+      },
+      {
+        "op": "next_draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "下回合能量2 / 下回合额外抽2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "next_energy",
+        "amount": 3
+      },
+      {
+        "op": "next_draw",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "下回合能量3 / 下回合额外抽2",
+    "exhaust": false
+  },
+  {
+    "id": "on_shed",
+    "class_id": "origami_ninja",
+    "name": "蜕纸",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_sly_wink.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "discard_hand",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 4
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "弃光手牌 / 抽牌4",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "discard_hand",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "弃光手牌 / 抽牌5",
+    "exhaust": true
+  },
+  {
+    "id": "on_smear",
+    "class_id": "origami_ninja",
+    "name": "擦毒上刃",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_poison_bottle.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 3,
+        "hits": 2
+      },
+      {
+        "op": "poison",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害3×2 / 剧毒4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "hits": 2
+      },
+      {
+        "op": "poison",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害4×2 / 剧毒5",
+    "exhaust": false
+  },
+  {
+    "id": "on_loose",
+    "class_id": "origami_ninja",
+    "name": "松线脱扣",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_sly_wink.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "energy",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "sly",
+      "exhaust"
+    ],
+    "short_desc": "能量1 / 抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "energy",
+        "amount": 2
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "sly",
+      "exhaust"
+    ],
+    "upgraded_short_desc": "能量2 / 抽牌1",
+    "exhaust": true
+  },
+  {
+    "id": "on_parade",
+    "class_id": "origami_ninja",
+    "name": "纸燕列阵",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_paper_plane.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5,
+        "per_card_played": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害5，本回合每张已打牌+2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 7,
+        "per_card_played": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害7，本回合每张已打牌+3",
+    "exhaust": false
+  },
+  {
+    "id": "on_fog",
+    "class_id": "origami_ninja",
+    "name": "千纸雾",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "intangible",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "无实体1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "intangible",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "无实体1",
+    "exhaust": true
+  },
+  {
+    "id": "on_quiver",
+    "class_id": "origami_ninja",
+    "name": "燕尾箭袋",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "add_card",
+        "amount": 4,
+        "count": 4,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [
+      "innate",
+      "exhaust"
+    ],
+    "short_desc": "获得4纸飞镖",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "add_card",
+        "amount": 5,
+        "count": 5,
+        "id": "token_shiv",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [
+      "innate",
+      "exhaust"
+    ],
+    "upgraded_short_desc": "获得5纸飞镖",
+    "exhaust": true
+  },
+  {
+    "id": "on_venom",
+    "class_id": "origami_ninja",
+    "name": "翠羽淬毒",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_poison_bottle.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "envenom",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "命中附毒1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "envenom",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "命中附毒1",
+    "exhaust": false
+  },
+  {
+    "id": "on_storm",
+    "class_id": "origami_ninja",
+    "name": "千刃阵雨",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": -1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "x_times": true
+      },
+      {
+        "op": "poison",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害4×X / 剧毒2",
+    "upgraded_cost": -1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6,
+        "x_times": true
+      },
+      {
+        "op": "poison",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害6×X / 剧毒3",
+    "exhaust": false
+  },
+  {
+    "id": "on_silk",
+    "class_id": "origami_ninja",
+    "name": "金蝉绢衣",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 13
+      },
+      {
+        "op": "intangible",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "格挡13 / 无实体1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 18
+      },
+      {
+        "op": "intangible",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "格挡18 / 无实体1",
+    "exhaust": true
+  },
+  {
+    "id": "on_assassin",
+    "class_id": "origami_ninja",
+    "name": "鹤嘴封喉",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 10,
+        "hits": 2
+      },
+      {
+        "op": "weak",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害10×2 / 虚弱2",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 13,
+        "hits": 2
+      },
+      {
+        "op": "weak",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害13×2 / 虚弱2",
+    "exhaust": false
+  },
+  {
+    "id": "on_moon",
+    "class_id": "origami_ninja",
+    "name": "月下纸替身",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_sly_wink.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 2
+      },
+      {
+        "op": "next_energy",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "sly",
+      "exhaust"
+    ],
+    "short_desc": "抽牌2 / 下回合能量1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      },
+      {
+        "op": "next_energy",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "sly",
+      "exhaust"
+    ],
+    "upgraded_short_desc": "抽牌3 / 下回合能量1",
+    "exhaust": true
+  },
+  {
+    "id": "on_garden",
+    "class_id": "origami_ninja",
+    "name": "百毒折花",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_poison_bottle.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "poison",
+        "amount": 8
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "全敌：剧毒8",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "poison",
+        "amount": 11
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "全敌：剧毒11",
+    "exhaust": true
+  }
+]

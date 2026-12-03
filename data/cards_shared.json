@@ -1,0 +1,979 @@
+[
+  {
+    "id": "paper_plane",
+    "class_id": "colorless",
+    "name": "纸飞机",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_paper_plane.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害4 / 抽牌1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害6 / 抽牌1",
+    "exhaust": false
+  },
+  {
+    "id": "quick_sketch",
+    "class_id": "colorless",
+    "name": "速写练习",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_quick_sketch.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "抽牌3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "抽牌4",
+    "exhaust": false
+  },
+  {
+    "id": "tape_patch",
+    "class_id": "colorless",
+    "name": "胶带修补",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_tape_patch.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 4
+      },
+      {
+        "op": "energy",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "格挡4 / 能量1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 6
+      },
+      {
+        "op": "energy",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "格挡6 / 能量1",
+    "exhaust": true
+  },
+  {
+    "id": "milk_tea",
+    "class_id": "colorless",
+    "name": "草莓奶茶",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_milk_tea.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "heal",
+        "amount": 4
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "回复4 / 抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "heal",
+        "amount": 6
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "回复6 / 抽牌1",
+    "exhaust": true
+  },
+  {
+    "id": "glitter_dust",
+    "class_id": "colorless",
+    "name": "亮粉眯眼",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_glitter_dust.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "weak",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：虚弱2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "weak",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：虚弱3",
+    "exhaust": false
+  },
+  {
+    "id": "sticker_cheer",
+    "class_id": "colorless",
+    "name": "贴纸应援",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_sticker_cheer.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "strength",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "力量2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "strength",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "力量3",
+    "exhaust": true
+  },
+  {
+    "id": "rainbow_splash",
+    "class_id": "colorless",
+    "name": "彩虹泼墨",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_rainbow_splash.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 12
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害12",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 16
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害16",
+    "exhaust": false
+  },
+  {
+    "id": "blanket_fort",
+    "class_id": "colorless",
+    "name": "毛毯城堡",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_blanket_fort.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 15
+      }
+    ],
+    "keywords": [
+      "retain"
+    ],
+    "short_desc": "格挡15",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 20
+      }
+    ],
+    "upgraded_keywords": [
+      "retain"
+    ],
+    "upgraded_short_desc": "格挡20",
+    "exhaust": false
+  },
+  {
+    "id": "doodle_aura",
+    "class_id": "colorless",
+    "name": "涂鸦光环",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_doodle_aura.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "end_block",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "回合末格挡5",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "end_block",
+        "amount": 7
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "回合末格挡7",
+    "exhaust": false
+  },
+  {
+    "id": "star_inspiration",
+    "class_id": "colorless",
+    "name": "灵感迸发",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_inspiration.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "turn_energy",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "每回合额外能量1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "turn_energy",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "每回合额外能量1",
+    "exhaust": false
+  },
+  {
+    "id": "seal",
+    "class_id": "colorless",
+    "name": "虹彩落印",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_enchant_sparkle.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "upgrade_hand",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "升级全部手牌",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "upgrade_hand",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "升级全部手牌",
+    "exhaust": true
+  },
+  {
+    "id": "meteor_crayon",
+    "class_id": "colorless",
+    "name": "流星蜡笔",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_meteor_crayon.png",
+    "cost": 3,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 19
+      },
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害19 / 虚弱1",
+    "upgraded_cost": 3,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 25
+      },
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害25 / 虚弱1",
+    "exhaust": false
+  },
+  {
+    "id": "token_shiv",
+    "class_id": "token",
+    "name": "纸飞镖",
+    "type": "attack",
+    "rarity": "special",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_paper_shiv.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "伤害4",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "伤害6",
+    "exhaust": true
+  },
+  {
+    "id": "token_royal_brush",
+    "class_id": "token",
+    "name": "王冠巨笔",
+    "type": "attack",
+    "rarity": "special",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 0,
+        "forged_power": true
+      }
+    ],
+    "keywords": [
+      "retain"
+    ],
+    "short_desc": "造成等同锻笔值的伤害",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 3,
+        "forged_power": true
+      }
+    ],
+    "upgraded_keywords": [
+      "retain"
+    ],
+    "upgraded_short_desc": "造成等同锻笔值的伤害+3",
+    "exhaust": false
+  },
+  {
+    "id": "token_soul",
+    "class_id": "token",
+    "name": "灵光",
+    "type": "skill",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "抽牌2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "抽牌3",
+    "exhaust": true
+  },
+  {
+    "id": "token_paint_splash",
+    "class_id": "token",
+    "name": "泼彩",
+    "type": "attack",
+    "rarity": "special",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_rainbow_splash.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 3
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "全敌：伤害3",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "全敌：伤害5",
+    "exhaust": true
+  },
+  {
+    "id": "token_mini_star",
+    "class_id": "token",
+    "name": "小星星",
+    "type": "skill",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "short_desc": "星辰1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "stars",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "upgraded_short_desc": "星辰2",
+    "exhaust": true
+  },
+  {
+    "id": "status_burn",
+    "class_id": "status",
+    "name": "烫手纸",
+    "type": "status",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_flame_scribble.png",
+    "effect_trigger": "turn_end_in_hand",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "unplayable"
+    ],
+    "short_desc": "留手：失去生命2",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable"
+    ],
+    "upgraded_short_desc": "留手：失去生命1",
+    "exhaust": false
+  },
+  {
+    "id": "status_dazed",
+    "class_id": "status",
+    "name": "眼冒金星",
+    "type": "status",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_status_dizzy.png",
+    "effect_trigger": "turn_end_in_hand",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "frail",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "short_desc": "留手：脆弱1",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "frail",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "upgraded_short_desc": "留手：脆弱1",
+    "exhaust": false
+  },
+  {
+    "id": "status_ink",
+    "class_id": "status",
+    "name": "洇墨",
+    "type": "status",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_status_dizzy.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "discard_random",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "随机弃牌1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "discard_random",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "随机弃牌1",
+    "exhaust": true
+  },
+  {
+    "id": "status_jam",
+    "class_id": "status",
+    "name": "卡钉",
+    "type": "status",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_robot_claw.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "失去生命1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "失去生命1",
+    "exhaust": true
+  },
+  {
+    "id": "status_splinter",
+    "class_id": "status",
+    "name": "倒刺",
+    "type": "status",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_crayon_poke.png",
+    "effect_trigger": "on_draw",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "short_desc": "抽到：失去生命1",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "upgraded_short_desc": "抽到：失去生命1",
+    "exhaust": false
+  },
+  {
+    "id": "status_glue",
+    "class_id": "status",
+    "name": "湿胶",
+    "type": "status",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_tape_patch.png",
+    "effect_trigger": "turn_end_in_hand",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "short_desc": "留手：虚弱1",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "upgraded_short_desc": "留手：虚弱1",
+    "exhaust": false
+  },
+  {
+    "id": "curse_scrawl",
+    "class_id": "curse",
+    "name": "潦草",
+    "type": "curse",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_curse_scribble.png",
+    "effect_trigger": "turn_end_in_hand",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "unplayable"
+    ],
+    "short_desc": "留手：失去生命1",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable"
+    ],
+    "upgraded_short_desc": "留手：失去生命1",
+    "exhaust": false
+  },
+  {
+    "id": "curse_crumple",
+    "class_id": "curse",
+    "name": "揉皱",
+    "type": "curse",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_curse_scribble.png",
+    "effect_trigger": "on_draw",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "frail",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "unplayable"
+    ],
+    "short_desc": "抽到：脆弱1",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "frail",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable"
+    ],
+    "upgraded_short_desc": "抽到：脆弱1",
+    "exhaust": false
+  },
+  {
+    "id": "curse_leak",
+    "class_id": "curse",
+    "name": "漏墨",
+    "type": "curse",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_curse_scribble.png",
+    "effect_trigger": "on_draw",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "unplayable"
+    ],
+    "short_desc": "抽到：失去生命2",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable"
+    ],
+    "upgraded_short_desc": "抽到：失去生命2",
+    "exhaust": false
+  },
+  {
+    "id": "curse_doubt",
+    "class_id": "curse",
+    "name": "怯笔",
+    "type": "curse",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_curse_scribble.png",
+    "effect_trigger": "turn_end_in_hand",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "unplayable"
+    ],
+    "short_desc": "留手：虚弱1",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable"
+    ],
+    "upgraded_short_desc": "留手：虚弱1",
+    "exhaust": false
+  },
+  {
+    "id": "curse_tear",
+    "class_id": "curse",
+    "name": "裂页",
+    "type": "curse",
+    "rarity": "special",
+    "target": "self",
+    "art": "res://assets/art/cards/card_curse_scribble.png",
+    "effect_trigger": "turn_end_in_hand",
+    "cost": -2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "vulnerable",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "unplayable",
+      "innate"
+    ],
+    "short_desc": "留手：易伤1",
+    "upgraded_cost": -2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "vulnerable",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "unplayable",
+      "innate"
+    ],
+    "upgraded_short_desc": "留手：易伤1",
+    "exhaust": false
+  }
+]

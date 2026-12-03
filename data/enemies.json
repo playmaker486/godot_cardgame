@@ -177,58 +177,861 @@
           }
         ]
       ]
+    },
+    {
+      "id": "enemy_leaf_bug",
+      "name": "树叶团子虫",
+      "rank": "normal",
+      "hp": 27,
+      "art": "res://assets/art/sprites/enemy_leaf_bug.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 5
+          },
+          {
+            "op": "damage",
+            "amount": 4
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 3,
+            "hits": 2
+          }
+        ],
+        [
+          {
+            "op": "block",
+            "amount": 7
+          },
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_mushroom",
+      "name": "彩铅蘑菇仔",
+      "rank": "normal",
+      "hp": 36,
+      "art": "res://assets/art/sprites/enemy_mushroom.png",
+      "intents": [
+        [
+          {
+            "op": "weak",
+            "amount": 1
+          },
+          {
+            "op": "block",
+            "amount": 4
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 10
+          }
+        ],
+        [
+          {
+            "op": "heal_self",
+            "amount": 3
+          },
+          {
+            "op": "damage",
+            "amount": 5
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_vine_elite",
+      "name": "藤蔓画架怪",
+      "rank": "elite",
+      "hp": 72,
+      "art": "res://assets/art/sprites/enemy_vine_elite.png",
+      "intents": [
+        [
+          {
+            "op": "vulnerable",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 7
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 6,
+            "hits": 2
+          }
+        ],
+        [
+          {
+            "op": "heal_self",
+            "amount": 5
+          },
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 15
+          },
+          {
+            "op": "block",
+            "amount": 4
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_boss_forest",
+      "name": "森林彩铅巨树",
+      "rank": "boss",
+      "hp": 118,
+      "art": "res://assets/art/sprites/enemy_boss_forest.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 12
+          },
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 5,
+            "hits": 3
+          }
+        ],
+        [
+          {
+            "op": "weak",
+            "amount": 2
+          },
+          {
+            "op": "damage",
+            "amount": 7
+          }
+        ],
+        [
+          {
+            "op": "heal_self",
+            "amount": 6
+          },
+          {
+            "op": "block",
+            "amount": 8
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 20
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_ink_crab",
+      "name": "墨水小螃蟹",
+      "rank": "normal",
+      "hp": 29,
+      "art": "res://assets/art/sprites/enemy_ink_crab.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 7
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 4,
+            "hits": 2
+          }
+        ],
+        [
+          {
+            "op": "weak",
+            "amount": 1
+          },
+          {
+            "op": "damage",
+            "amount": 5
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_paper_boat",
+      "name": "纸船小海盗",
+      "rank": "normal",
+      "hp": 35,
+      "art": "res://assets/art/sprites/enemy_paper_boat.png",
+      "intents": [
+        [
+          {
+            "op": "damage",
+            "amount": 6
+          },
+          {
+            "op": "steal_gold",
+            "amount": 3
+          }
+        ],
+        [
+          {
+            "op": "block",
+            "amount": 5
+          },
+          {
+            "op": "vulnerable",
+            "amount": 1
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 10
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_anchor_elite",
+      "name": "铁锚颜料骑士",
+      "rank": "elite",
+      "hp": 70,
+      "art": "res://assets/art/sprites/enemy_anchor_elite.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 12
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 14
+          },
+          {
+            "op": "weak",
+            "amount": 1
+          }
+        ],
+        [
+          {
+            "op": "strength",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 6
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 8,
+            "hits": 2
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_boss_kraken",
+      "name": "墨汁章鱼船长",
+      "rank": "boss",
+      "hp": 112,
+      "art": "res://assets/art/sprites/enemy_boss_kraken.png",
+      "intents": [
+        [
+          {
+            "op": "weak",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 9
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 4,
+            "hits": 4
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 8
+          },
+          {
+            "op": "steal_gold",
+            "amount": 5
+          }
+        ],
+        [
+          {
+            "op": "block",
+            "amount": 12
+          },
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 19
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_paper_bee",
+      "name": "折纸小蜜蜂",
+      "rank": "normal",
+      "hp": 45,
+      "art": "res://assets/art/sprites/enemy_paper_bee.png",
+      "intents": [
+        [
+          {
+            "op": "damage",
+            "amount": 5,
+            "hits": 2
+          }
+        ],
+        [
+          {
+            "op": "vulnerable",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 5
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 13
+          }
+        ],
+        [
+          {
+            "op": "block",
+            "amount": 6
+          },
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_tape_mummy",
+      "name": "胶带木乃伊",
+      "rank": "normal",
+      "hp": 54,
+      "art": "res://assets/art/sprites/enemy_tape_mummy.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 10
+          },
+          {
+            "op": "weak",
+            "amount": 1
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 13
+          }
+        ],
+        [
+          {
+            "op": "heal_self",
+            "amount": 5
+          },
+          {
+            "op": "block",
+            "amount": 6
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 6,
+            "hits": 2
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_stapler_elite",
+      "name": "订书机巨兽",
+      "rank": "elite",
+      "hp": 94,
+      "art": "res://assets/art/sprites/enemy_stapler_elite.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 13
+          },
+          {
+            "op": "vulnerable",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 7,
+            "hits": 3
+          }
+        ],
+        [
+          {
+            "op": "strength",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 9
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 21
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_boss_queen",
+      "name": "折纸蜂后",
+      "rank": "boss",
+      "hp": 165,
+      "art": "res://assets/art/sprites/enemy_boss_queen.png",
+      "intents": [
+        [
+          {
+            "op": "damage",
+            "amount": 7,
+            "hits": 2
+          }
+        ],
+        [
+          {
+            "op": "block",
+            "amount": 15
+          },
+          {
+            "op": "vulnerable",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 6,
+            "hits": 3
+          }
+        ],
+        [
+          {
+            "op": "heal_self",
+            "amount": 7
+          },
+          {
+            "op": "strength",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 24
+          },
+          {
+            "op": "block",
+            "amount": 6
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_frame_knight",
+      "name": "画框守卫",
+      "rank": "normal",
+      "hp": 64,
+      "art": "res://assets/art/sprites/enemy_frame_knight.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 14
+          },
+          {
+            "op": "damage",
+            "amount": 7
+          }
+        ],
+        [
+          {
+            "op": "vulnerable",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 18
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 8,
+            "hits": 2
+          },
+          {
+            "op": "block",
+            "amount": 6
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_prism_golem",
+      "name": "棱镜彩钻偶",
+      "rank": "normal",
+      "hp": 70,
+      "art": "res://assets/art/sprites/enemy_prism_golem.png",
+      "intents": [
+        [
+          {
+            "op": "damage",
+            "amount": 6,
+            "hits": 3
+          }
+        ],
+        [
+          {
+            "op": "weak",
+            "amount": 2
+          },
+          {
+            "op": "block",
+            "amount": 12
+          }
+        ],
+        [
+          {
+            "op": "strength",
+            "amount": 2
+          },
+          {
+            "op": "damage",
+            "amount": 9
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 19
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_palette_elite",
+      "name": "调色盘大法师",
+      "rank": "elite",
+      "hp": 122,
+      "art": "res://assets/art/sprites/enemy_palette_elite.png",
+      "intents": [
+        [
+          {
+            "op": "weak",
+            "amount": 2
+          },
+          {
+            "op": "damage",
+            "amount": 9
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 7,
+            "hits": 3
+          }
+        ],
+        [
+          {
+            "op": "block",
+            "amount": 16
+          },
+          {
+            "op": "strength",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "vulnerable",
+            "amount": 2
+          },
+          {
+            "op": "damage",
+            "amount": 8
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 25
+          }
+        ]
+      ]
+    },
+    {
+      "id": "enemy_boss_gallery",
+      "name": "金色画廊大总管",
+      "rank": "boss",
+      "hp": 225,
+      "art": "res://assets/art/sprites/enemy_boss_gallery.png",
+      "intents": [
+        [
+          {
+            "op": "block",
+            "amount": 18
+          },
+          {
+            "op": "weak",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 8,
+            "hits": 3
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 12
+          },
+          {
+            "op": "vulnerable",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 28
+          }
+        ],
+        [
+          {
+            "op": "heal_self",
+            "amount": 10
+          },
+          {
+            "op": "strength",
+            "amount": 2
+          }
+        ],
+        [
+          {
+            "op": "damage",
+            "amount": 10,
+            "hits": 2
+          },
+          {
+            "op": "block",
+            "amount": 12
+          }
+        ]
+      ]
     }
   ],
-  "encounters": {
-    "1": {
-      "battle": [
+  "acts": {
+    "overgrowth": {
+      "act": 1,
+      "name": "涂鸦密林",
+      "theme_tint": "#E6F1DB",
+      "easy_pool": [
         [
           "enemy_slime"
+        ],
+        [
+          "enemy_leaf_bug"
         ],
         [
           "enemy_scissors"
         ]
-      ]
-    },
-    "2": {
-      "battle": [
+      ],
+      "hard_pool": [
         [
           "enemy_eraser"
         ],
         [
-          "enemy_slime",
-          "enemy_slime"
-        ]
-      ]
-    },
-    "3": {
-      "battle": [
-        [
-          "enemy_eraser"
+          "enemy_mushroom"
         ],
         [
           "enemy_slime",
-          "enemy_slime"
-        ]
-      ]
-    },
-    "4": {
-      "battle": [
+          "enemy_leaf_bug"
+        ],
         [
           "enemy_scissors",
-          "enemy_slime"
+          "enemy_mushroom"
         ]
       ],
-      "elite": [
+      "elite_pool": [
         [
           "enemy_origami"
+        ],
+        [
+          "enemy_vine_elite"
+        ]
+      ],
+      "boss_pool": [
+        [
+          "enemy_boss_forest"
+        ],
+        [
+          "enemy_boss"
         ]
       ]
     },
-    "7": {
-      "boss": [
+    "underdocks": {
+      "act": 1,
+      "name": "墨水地下港",
+      "theme_tint": "#DFEEF4",
+      "easy_pool": [
         [
-          "enemy_boss"
+          "enemy_ink_crab"
+        ],
+        [
+          "enemy_paper_boat"
+        ]
+      ],
+      "hard_pool": [
+        [
+          "enemy_ink_crab",
+          "enemy_ink_crab"
+        ],
+        [
+          "enemy_ink_crab",
+          "enemy_paper_boat"
+        ]
+      ],
+      "elite_pool": [
+        [
+          "enemy_anchor_elite"
+        ]
+      ],
+      "boss_pool": [
+        [
+          "enemy_boss_kraken"
+        ]
+      ]
+    },
+    "hive": {
+      "act": 2,
+      "name": "折纸蜂巢",
+      "theme_tint": "#F8EBC8",
+      "easy_pool": [
+        [
+          "enemy_paper_bee"
+        ],
+        [
+          "enemy_tape_mummy"
+        ]
+      ],
+      "hard_pool": [
+        [
+          "enemy_paper_bee",
+          "enemy_paper_bee"
+        ],
+        [
+          "enemy_tape_mummy",
+          "enemy_paper_bee"
+        ]
+      ],
+      "elite_pool": [
+        [
+          "enemy_stapler_elite"
+        ]
+      ],
+      "boss_pool": [
+        [
+          "enemy_boss_queen"
+        ]
+      ]
+    },
+    "glory": {
+      "act": 3,
+      "name": "金色画廊",
+      "theme_tint": "#F8E7C9",
+      "easy_pool": [
+        [
+          "enemy_frame_knight"
+        ],
+        [
+          "enemy_prism_golem"
+        ]
+      ],
+      "hard_pool": [
+        [
+          "enemy_frame_knight",
+          "enemy_prism_golem"
+        ],
+        [
+          "enemy_prism_golem",
+          "enemy_prism_golem"
+        ]
+      ],
+      "elite_pool": [
+        [
+          "enemy_palette_elite"
+        ]
+      ],
+      "boss_pool": [
+        [
+          "enemy_boss_gallery"
         ]
       ]
     }

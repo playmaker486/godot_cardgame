@@ -5,7 +5,8 @@ const Icons = preload("res://scripts/autoload/doodle_icons.gd")
 const PAPER := Color("#FFFDF7")
 const INK := Color("#232323")
 const CARD_COLORS := {
-	"attack": Color("#FF6B81"), "skill": Color("#5BC0EB"), "power": Color("#FFD166")
+	"attack": Color("#FF6B81"), "skill": Color("#5BC0EB"), "power": Color("#FFD166"),
+	"status": Color("#B8C0CC"), "curse": Color("#8E7DBE")
 }
 const BUTTON_COLORS := {
 	"pink": Color("#FFA8B8"), "mint": Color("#A7E7CA"), "butter": Color("#FFE39A")
@@ -96,9 +97,10 @@ func sparkle(canvas: CanvasItem, center: Vector2, radius: float, color: Color) -
 	canvas.draw_colored_polygon(points, color)
 
 
-func draw_paper(canvas: Control) -> void:
+func draw_paper(canvas: Control, biome := "") -> void:
 	var size := canvas.size
-	canvas.draw_rect(Rect2(Vector2.ZERO, size), PAPER)
+	var wash := Color(DataDB.acts.get(biome, {}).get("theme_tint", PAPER.to_html(false)))
+	canvas.draw_rect(Rect2(Vector2.ZERO, size), PAPER.lerp(wash, 0.38))
 	for x in range(0, ceili(size.x), 28):
 		canvas.draw_line(Vector2(x, 0), Vector2(x, size.y), Color("#E5ECE8"))
 	for y in range(0, ceili(size.y), 28):
@@ -115,20 +117,7 @@ func _corner(canvas: CanvasItem, origin: Vector2, direction: Vector2, tint: Colo
 		canvas.draw_line(start, end, tint, 4 + i % 3, true)
 
 
-func draw_hud(canvas: Control, box: StyleBoxFlat, hp: int, floor_number: int) -> void:
-	var size := canvas.size
-	var bar := Rect2(28, 15, size.x - 56, 60)
-	box.draw(canvas.get_canvas_item(), bar)
-	Icons.draw(canvas, "heart", Vector2(60, 44), 27)
-	canvas.draw_string(font, Vector2(84, 53), "%d/%d" % [hp, GameState.MAX_HP], HORIZONTAL_ALIGNMENT_LEFT, -1, 22, INK)
-	canvas.draw_line(Vector2(169, 29), Vector2(168, 60), Color("#D8D0BE"), 2, true)
-	for i in GameState.relics.size():
-		draw_sticker(canvas, GameState.relics[i], Vector2(200 + i * 44, 44))
-	var caption := "第 %d/7 层" % floor_number
-	canvas.draw_string(font, Vector2(size.x / 2 - 72, 53), caption, HORIZONTAL_ALIGNMENT_CENTER, 144, 23, INK)
-
-
 func draw_sticker(canvas: CanvasItem, id: String, at: Vector2) -> void:
 	canvas.draw_circle(at + Vector2(1, 2), 17, INK, true, -1, true)
 	canvas.draw_circle(at, 15, Color("#FFF1CE"), true, -1, true)
-	Icons.draw(canvas, id, at, 27)
+	Icons.draw(canvas, DataDB.relics.get(id, {}).get("icon", id), at, 27)

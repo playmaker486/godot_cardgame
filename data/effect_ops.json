@@ -1,0 +1,293 @@
+{
+  "conventions": {
+    "effects": "Resolve entries in array order. Every op has an integer amount. For whole-hand, boolean or one-shot actions use 1.",
+    "target": "Attacks and debuffs target the designated opponent(s). Resources, defense, healing, and self-costs target the caster. On self-target status/curse cards debuffs target the holder.",
+    "timing": "Cards default to on_play. on_draw fires on entering hand via draw. turn_end_in_hand fires before ethereal and discard. Unplayable cards cannot be played. Upgrade replaces the cost, star cost, keywords, effects and description together.",
+    "enchantments": "Static modifiers are materialized by get_card. first_play is tracked per physical copy per battle. on_hit runs for each hit on its target. on_play runs once per play on the caster. A cost modifier never replaces a negative cost sentinel.",
+    "encounters": "Choose a formation from the biome pool. Enemy intent rows cycle from row zero. Each inner list is one turn in execution order.",
+    "events": "Costs and effects are ordered run actions in a different namespace (action). Check payment, inventory and selection eligibility before committing. A start_battle reward is granted on victory."
+  },
+  "ops": {
+    "damage": {
+      "meaning": "Deal amount per hit. Use the card/intent target. Card and Osty attacks apply strength and attack statuses; potion damage is fixed.",
+      "parameters": {
+        "hits": "positive hit count (default 1)",
+        "aoe": "target all opponents",
+        "if_vulnerable_bonus": "flat bonus against vulnerable targets",
+        "scale_strength": "strength multiplier (default 1)",
+        "block_as_damage": "add caster's current block",
+        "per_card_played": "bonus per previously played card this turn",
+        "per_strike": "bonus per basic strike in deck",
+        "per_exhaust": "bonus per exhausted card this battle",
+        "per_orb": "bonus per occupied orb slot",
+        "claw_scale": "add current shared claw bonus, then increase it by this much once per play",
+        "lifesteal": "heal actual HP damage dealt",
+        "kill_max_hp": "gain maximum HP on a kill",
+        "x_times": "repeat for each energy paid",
+        "forged_power": "add this battle's accumulated forge value"
+      }
+    },
+    "block": {
+      "meaning": "Gain block. Dexterity and frail affect card block.",
+      "parameters": {}
+    },
+    "heal": {
+      "meaning": "Restore HP up to maximum.",
+      "parameters": {
+        "unit": "percent_max_hp interprets amount as percent; otherwise flat"
+      }
+    },
+    "lose_hp": {
+      "meaning": "Lose HP directly, bypassing block and Osty.",
+      "parameters": {}
+    },
+    "gain_max_hp": {
+      "meaning": "Increase maximum HP without implicit healing.",
+      "parameters": {}
+    },
+    "draw": {
+      "meaning": "Draw up to the hand limit.",
+      "parameters": {
+        "per_discarded": "multiply amount by cards discarded by the previous operation"
+      }
+    },
+    "energy": {
+      "meaning": "Gain energy now.",
+      "parameters": {}
+    },
+    "next_energy": {
+      "meaning": "Gain extra energy next turn only.",
+      "parameters": {}
+    },
+    "turn_energy": {
+      "meaning": "Increase energy gained at each turn start this battle.",
+      "parameters": {}
+    },
+    "next_draw": {
+      "meaning": "Draw extra cards next turn only.",
+      "parameters": {}
+    },
+    "stars": {
+      "meaning": "Gain persistent battle stars.",
+      "parameters": {}
+    },
+    "forge": {
+      "meaning": "Increase battle forge value. The first forge creates one royal brush in hand (overflow to discard). All brushes read that value.",
+      "parameters": {}
+    },
+    "gain_gold": {
+      "meaning": "Gain run gold.",
+      "parameters": {}
+    },
+    "discard_random": {
+      "meaning": "Discard amount random other hand cards.",
+      "parameters": {}
+    },
+    "discard_hand": {
+      "meaning": "Discard all remaining hand cards. Record the number discarded.",
+      "parameters": {}
+    },
+    "exhaust_random": {
+      "meaning": "Exhaust amount random other hand cards.",
+      "parameters": {}
+    },
+    "exhaust_hand": {
+      "meaning": "Exhaust all remaining hand cards.",
+      "parameters": {}
+    },
+    "upgrade_hand": {
+      "meaning": "Upgrade remaining hand cards for this battle.",
+      "parameters": {}
+    },
+    "add_card": {
+      "meaning": "Create count temporary copies. Choose exactly one of id or pool. Full hands overflow to discard.",
+      "parameters": {
+        "id": "defined card ID",
+        "pile": "hand, draw or discard",
+        "count": "positive copy count, equal to amount",
+        "pool": "colorless picks a random colorless card",
+        "temp_zero_cost": "costs zero energy for this battle",
+        "upgraded": "create upgraded copies"
+      }
+    },
+    "channel": {
+      "meaning": "Channel amount orbs in order. Evoke oldest first if full.",
+      "parameters": {
+        "orb": "lightning, frost, dark or plasma"
+      }
+    },
+    "evoke": {
+      "meaning": "Activate the oldest orb times times, stopping if empty.",
+      "parameters": {
+        "times": "positive activations, equal to amount",
+        "keep": "retain the orb after activation"
+      }
+    },
+    "orb_slot": {
+      "meaning": "Add empty orb slots up to a total of ten.",
+      "parameters": {}
+    },
+    "summon": {
+      "meaning": "Revive Osty with amount HP, or increase current and maximum HP by amount.",
+      "parameters": {}
+    },
+    "osty_attack": {
+      "meaning": "If Osty is alive, attack for amount plus strength per hit.",
+      "parameters": {
+        "hits": "positive hit count",
+        "aoe": "target all enemies",
+        "use_osty_hp": "add Osty's current HP to base damage"
+      }
+    },
+    "strength": {
+      "meaning": "Increase attack damage per hit.",
+      "parameters": {}
+    },
+    "temp_strength": {
+      "meaning": "Gain strength until end of this turn.",
+      "parameters": {}
+    },
+    "double_strength": {
+      "meaning": "Double current strength once.",
+      "parameters": {}
+    },
+    "dexterity": {
+      "meaning": "Increase card block.",
+      "parameters": {}
+    },
+    "focus": {
+      "meaning": "Increase non-plasma orb power.",
+      "parameters": {}
+    },
+    "vulnerable": {
+      "meaning": "Take 50% more attack damage for amount turns.",
+      "parameters": {
+        "aoe": "target all enemies"
+      }
+    },
+    "weak": {
+      "meaning": "Deal 25% less attack damage for amount turns.",
+      "parameters": {}
+    },
+    "frail": {
+      "meaning": "Gain 25% less card block for amount turns.",
+      "parameters": {}
+    },
+    "poison": {
+      "meaning": "At turn start lose HP equal to stacks; then lose one stack.",
+      "parameters": {}
+    },
+    "multiply_poison": {
+      "meaning": "Multiply existing poison by amount.",
+      "parameters": {}
+    },
+    "doom": {
+      "meaning": "At enemy turn end defeat it if stacks reach its HP.",
+      "parameters": {}
+    },
+    "thorns": {
+      "meaning": "Retaliate for amount when hit.",
+      "parameters": {}
+    },
+    "metallicize": {
+      "meaning": "Gain amount block at turn end.",
+      "parameters": {}
+    },
+    "artifact": {
+      "meaning": "Negate the next amount debuffs.",
+      "parameters": {}
+    },
+    "ritual": {
+      "meaning": "Gain amount strength at turn end.",
+      "parameters": {}
+    },
+    "blur": {
+      "meaning": "Retain block across the next amount turn boundaries.",
+      "parameters": {}
+    },
+    "barricade": {
+      "meaning": "Retain block across all turns.",
+      "parameters": {}
+    },
+    "intangible": {
+      "meaning": "Cap each instance of damage at one for amount turns.",
+      "parameters": {}
+    },
+    "accuracy": {
+      "meaning": "Add amount to each shiv hit.",
+      "parameters": {}
+    },
+    "envenom": {
+      "meaning": "Apply amount poison on unblocked attack hits.",
+      "parameters": {}
+    },
+    "noxious_fumes": {
+      "meaning": "Apply amount poison to all enemies at turn start.",
+      "parameters": {}
+    },
+    "demon_form": {
+      "meaning": "Gain amount strength at turn start.",
+      "parameters": {}
+    },
+    "feel_no_pain": {
+      "meaning": "Gain amount block for each exhausted card.",
+      "parameters": {}
+    },
+    "dark_embrace": {
+      "meaning": "Draw amount cards for each exhausted card.",
+      "parameters": {}
+    },
+    "juggernaut": {
+      "meaning": "Deal amount damage to a random enemy each time block is gained.",
+      "parameters": {}
+    },
+    "rupture": {
+      "meaning": "Gain amount strength on HP loss caused by your cards.",
+      "parameters": {}
+    },
+    "corruption": {
+      "meaning": "Skills cost zero and exhaust.",
+      "parameters": {}
+    },
+    "double_tap": {
+      "meaning": "Resolve the next amount attacks twice.",
+      "parameters": {}
+    },
+    "star_regen": {
+      "meaning": "Gain amount stars at turn start.",
+      "parameters": {}
+    },
+    "end_block": {
+      "meaning": "Gain amount block at turn end.",
+      "parameters": {}
+    },
+    "echo_form": {
+      "meaning": "Resolve the first amount cards each turn twice.",
+      "parameters": {
+        "duration": "next_card applies just to the next card, once"
+      }
+    },
+    "add_status_card": {
+      "meaning": "Insert amount status cards into the player's pile.",
+      "parameters": {
+        "id": "status card ID",
+        "pile": "draw (shuffle in) or discard"
+      }
+    },
+    "split_or_summon": {
+      "meaning": "Summon up to amount reinforcements.",
+      "parameters": {
+        "id": "enemy ID",
+        "limit": "maximum living reinforcements of this ID"
+      }
+    },
+    "heal_self": {
+      "meaning": "Restore acting enemy HP up to its maximum.",
+      "parameters": {}
+    },
+    "steal_gold": {
+      "meaning": "Remove up to amount run gold.",
+      "parameters": {}
+    }
+  }
+}

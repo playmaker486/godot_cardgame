@@ -1,57 +1,1021 @@
-[
-  {
-    "id": "sticker_star",
-    "name": "星星贴纸",
-    "short_desc": "首回合抽 +1",
-    "trigger": "opening",
-    "effect": {
-      "op": "draw",
-      "amount": 1
+{
+  "relics": [
+    {
+      "id": "berry_bandaid",
+      "name": "草莓创可贴",
+      "tier": "starter",
+      "class_id": "crayon_knight",
+      "short_desc": "战斗胜利后回复 6 生命",
+      "icon": "sticker_strawberry",
+      "trigger": "victory",
+      "params": {
+        "effects": [
+          {
+            "op": "heal",
+            "amount": 6
+          }
+        ]
+      }
     },
-    "interval": 1
-  },
-  {
-    "id": "sticker_crayon_box",
-    "name": "迷你蜡笔盒",
-    "short_desc": "开战力量 +1",
-    "trigger": "opening",
-    "effect": {
-      "op": "strength",
-      "amount": 1
+    {
+      "id": "pinwheel_charm",
+      "name": "折纸风车",
+      "tier": "starter",
+      "class_id": "origami_ninja",
+      "short_desc": "首回合多抽 2 张牌",
+      "icon": "sticker_clover",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "draw",
+            "amount": 2
+          }
+        ]
+      }
     },
-    "interval": 1
-  },
-  {
-    "id": "sticker_eraser_crumb",
-    "name": "橡皮屑护符",
-    "short_desc": "开战格挡 6",
-    "trigger": "opening",
-    "effect": {
-      "op": "block",
-      "amount": 6
+    {
+      "id": "doodle_battery",
+      "name": "涂鸦电池",
+      "tier": "starter",
+      "class_id": "block_bot",
+      "short_desc": "开战时充能 1 个闪电球",
+      "icon": "strength",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "channel",
+            "amount": 1,
+            "orb": "lightning"
+          }
+        ]
+      }
     },
-    "interval": 1
-  },
-  {
-    "id": "sticker_strawberry",
-    "name": "草莓糖果",
-    "short_desc": "胜利回复 6",
-    "trigger": "victory",
-    "effect": {
-      "op": "heal",
-      "amount": 6
+    {
+      "id": "crown_sticker",
+      "name": "星冠贴纸",
+      "tier": "starter",
+      "class_id": "star_sovereign",
+      "short_desc": "开战时获得 1 星辰",
+      "icon": "elite",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "stars",
+            "amount": 1
+          }
+        ]
+      }
     },
-    "interval": 1
-  },
-  {
-    "id": "sticker_clover",
-    "name": "四叶草印章",
-    "short_desc": "每 4 张牌格挡 3",
-    "trigger": "card_played",
-    "effect": {
-      "op": "block",
-      "amount": 3
+    {
+      "id": "puppet_ribbon",
+      "name": "手偶丝带",
+      "tier": "starter",
+      "class_id": "ghost_puppeteer",
+      "short_desc": "开战时召唤 8 生命的幽灵手",
+      "icon": "heart",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "summon",
+            "amount": 8
+          }
+        ]
+      }
     },
-    "interval": 4
-  }
-]
+    {
+      "id": "sticker_star",
+      "name": "星星贴纸",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "首回合多抽 1 张牌",
+      "icon": "sticker_star",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "draw",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "crayon_mini_box",
+      "name": "迷你蜡笔盒",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "开战时获得 1 力量",
+      "icon": "sticker_crayon_box",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "eraser_charm",
+      "name": "橡皮屑护符",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "开战时获得 6 格挡",
+      "icon": "sticker_eraser_crumb",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "block",
+            "amount": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "strawberry_candy",
+      "name": "草莓糖果",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "战斗胜利后回复 6 生命",
+      "icon": "sticker_strawberry",
+      "trigger": "victory",
+      "params": {
+        "effects": [
+          {
+            "op": "heal",
+            "amount": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "clover_stamp",
+      "name": "四叶草印章",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "每打出 4 张牌获得 3 格挡",
+      "icon": "sticker_clover",
+      "trigger": "card_played",
+      "params": {
+        "interval": 4,
+        "scope": "combat",
+        "effects": [
+          {
+            "op": "block",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "shiny_coin",
+      "name": "闪亮硬币",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "战后金币奖励 +15%",
+      "icon": "treasure",
+      "trigger": "gold_reward",
+      "params": {
+        "effects": [
+          {
+            "op": "multiply_gold_reward",
+            "amount": 1.15
+          }
+        ]
+      }
+    },
+    {
+      "id": "sharp_pencil",
+      "name": "尖头铅笔",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "每战首张攻击牌伤害 +4",
+      "icon": "damage",
+      "trigger": "before_card",
+      "params": {
+        "card_type": "attack",
+        "limit": 1,
+        "scope": "combat",
+        "effects": [
+          {
+            "op": "damage_bonus",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "washi_roll",
+      "name": "和纸胶带",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "开战时获得 1 敏捷",
+      "icon": "block",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "dexterity",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "mini_bell",
+      "name": "迷你铃铛",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "药水掉落率增加 15 个百分点",
+      "icon": "treasure",
+      "trigger": "potion_drop_roll",
+      "params": {
+        "effects": [
+          {
+            "op": "add_probability",
+            "amount": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper_clip",
+      "name": "回形针",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "开战时对全体敌人施加 1 层易伤",
+      "icon": "vulnerable",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "vulnerable",
+            "amount": 1,
+            "aoe": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ink_dropper",
+      "name": "墨水滴管",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "开战时获得 1 护膜",
+      "icon": "weak",
+      "trigger": "opening",
+      "params": {
+        "effects": [
+          {
+            "op": "artifact",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "sketch_pad",
+      "name": "随身速写板",
+      "tier": "common",
+      "class_id": "",
+      "short_desc": "休息时额外回复 10 生命",
+      "icon": "rest",
+      "trigger": "rest_heal",
+      "params": {
+        "effects": [
+          {
+            "op": "heal",
+            "amount": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "double_brush",
+      "name": "双头画笔",
+      "tier": "uncommon",
+      "class_id": "",
+      "short_desc": "每打出 3 张攻击牌获得 1 力量",
+      "icon": "battle",
+      "trigger": "card_played",
+      "params": {
+        "card_type": "attack",
+        "interval": 3,
+        "scope": "combat",
+        "effects": [
+          {
+            "op": "strength",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "origami_crane",
+      "name": "千纸鹤",
+      "tier": "uncommon",
+      "class_id": "",
+      "short_desc": "每打出 3 张技能牌获得 1 敏捷",
+      "icon": "sticker_clover",
+      "trigger": "card_played",
+      "params": {
+        "card_type": "skill",
+        "interval": 3,
+        "scope": "combat",
+        "effects": [
+          {
+            "op": "dexterity",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "prism_ruler",
+      "name": "棱镜直尺",
+      "tier": "uncommon",
+      "class_id": "",
+      "short_desc": "每回合首次打出能力牌时抽 2 张牌",
+      "icon": "sticker_crayon_box",
+      "trigger": "card_played",
+      "params": {
+        "card_type": "power",
+        "limit": 1,
+        "scope": "turn",
+        "effects": [
+          {
+            "op": "draw",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "magic_eraser",
+      "name": "魔法橡皮",
+      "tier": "uncommon",
+      "class_id": "",
+      "short_desc": "商店删牌价格降低 25 金币",
+      "icon": "sticker_eraser_crumb",
+      "trigger": "shop_price",
+      "params": {
+        "service": "remove_card",
+        "effects": [
+          {
+            "op": "price_delta",
+            "amount": -25,
+            "minimum": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "star_jar",
+      "name": "星星罐",
+      "tier": "uncommon",
+      "class_id": "star_sovereign",
+      "short_desc": "每回合开始时获得 1 星辰",
+      "icon": "sticker_star",
+      "trigger": "turn_start",
+      "params": {
+        "effects": [
+          {
+            "op": "stars",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "orb_rack",
+      "name": "充能球支架",
+      "tier": "uncommon",
+      "class_id": "block_bot",
+      "short_desc": "增加 1 个充能球槽",
+      "icon": "block",
+      "trigger": "passive",
+      "params": {
+        "effects": [
+          {
+            "op": "orb_slot",
+            "amount": 1,
+            "maximum": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghost_bell",
+      "name": "幽灵铃",
+      "tier": "uncommon",
+      "class_id": "ghost_puppeteer",
+      "short_desc": "每次召唤幽灵手额外增加 4 生命",
+      "icon": "heart",
+      "trigger": "before_summon",
+      "params": {
+        "effects": [
+          {
+            "op": "summon_bonus",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "venom_nib",
+      "name": "淬毒笔尖",
+      "tier": "uncommon",
+      "class_id": "",
+      "short_desc": "每次施加剧毒时多加 1 层",
+      "icon": "weak",
+      "trigger": "before_poison",
+      "params": {
+        "effects": [
+          {
+            "op": "poison_bonus",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "lucky_dice",
+      "name": "幸运骰子",
+      "tier": "uncommon",
+      "class_id": "",
+      "short_desc": "战后卡牌奖励改为 4 选 1",
+      "icon": "treasure",
+      "trigger": "card_reward",
+      "params": {
+        "effects": [
+          {
+            "op": "set_choices",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "pocket_palette",
+      "name": "口袋调色盘",
+      "tier": "uncommon",
+      "class_id": "",
+      "short_desc": "开战时为随机一张手牌附魔省墨，持续本战",
+      "icon": "sticker_crayon_box",
+      "trigger": "opening_hand_drawn",
+      "params": {
+        "effects": [
+          {
+            "op": "enchant_card",
+            "count": 1,
+            "pile": "hand",
+            "selection": "random",
+            "enchantment": "efficient",
+            "duration": "combat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "golden_crayon",
+      "name": "金蜡笔",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "每回合打出第 6 张牌时获得 1 能量",
+      "icon": "sticker_crayon_box",
+      "trigger": "card_played",
+      "params": {
+        "at_count": 6,
+        "scope": "turn",
+        "effects": [
+          {
+            "op": "energy",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "rainbow_ribbon",
+      "name": "彩虹丝带",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "每逢第 3、6、9 等回合，获得 1 能量并抽 1 张牌",
+      "icon": "sticker_star",
+      "trigger": "turn_start",
+      "params": {
+        "interval": 3,
+        "scope": "combat",
+        "effects": [
+          {
+            "op": "energy",
+            "amount": 1
+          },
+          {
+            "op": "draw",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "phoenix_sticker",
+      "name": "不死鸟贴纸",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "致死时消耗，恢复至最大生命的 50%",
+      "icon": "heart",
+      "trigger": "lethal_damage",
+      "params": {
+        "consume": true,
+        "effects": [
+          {
+            "op": "revive",
+            "fraction_max_hp": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiny_anvil",
+      "name": "迷你铁砧",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "拾取时随机升级卡组中的 3 张牌",
+      "icon": "strength",
+      "trigger": "pickup",
+      "params": {
+        "effects": [
+          {
+            "op": "upgrade_card",
+            "count": 3,
+            "selection": "random",
+            "pile": "deck",
+            "distinct": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "enchant_stamp",
+      "name": "重演印章",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "拾取时为自选的 1 张牌附魔重演",
+      "icon": "sticker_star",
+      "trigger": "pickup",
+      "params": {
+        "effects": [
+          {
+            "op": "enchant_card",
+            "count": 1,
+            "selection": "choose",
+            "pile": "deck",
+            "enchantment": "replay"
+          }
+        ]
+      }
+    },
+    {
+      "id": "potion_belt",
+      "name": "药水腰带",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "药水栏位 +2",
+      "icon": "treasure",
+      "trigger": "passive",
+      "params": {
+        "effects": [
+          {
+            "op": "potion_slots",
+            "amount": 2,
+            "maximum": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "fossil_sketch",
+      "name": "化石拓印",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "每战首次受击时免除该次伤害",
+      "icon": "block",
+      "trigger": "before_attack_hit",
+      "params": {
+        "limit": 1,
+        "scope": "combat",
+        "effects": [
+          {
+            "op": "prevent_damage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "master_brush",
+      "name": "大师画笔",
+      "tier": "rare",
+      "class_id": "",
+      "short_desc": "每回合首张牌费用 -1，最低为 0",
+      "icon": "sticker_crayon_box",
+      "trigger": "before_card",
+      "params": {
+        "limit": 1,
+        "scope": "turn",
+        "effects": [
+          {
+            "op": "cost_delta",
+            "amount": -1,
+            "minimum": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "vip_coupon",
+      "name": "贵宾折扣券",
+      "tier": "shop",
+      "class_id": "",
+      "short_desc": "商店全场八折",
+      "icon": "treasure",
+      "trigger": "shop_price",
+      "params": {
+        "effects": [
+          {
+            "op": "price_multiplier",
+            "amount": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "mirror_paper",
+      "name": "镜面纸",
+      "tier": "shop",
+      "class_id": "",
+      "short_desc": "拾取时复制卡组中自选的 1 张牌",
+      "icon": "sticker_eraser_crumb",
+      "trigger": "pickup",
+      "params": {
+        "effects": [
+          {
+            "op": "copy_card",
+            "count": 1,
+            "pile": "deck",
+            "selection": "choose"
+          }
+        ]
+      }
+    },
+    {
+      "id": "color_wheel",
+      "name": "手持色轮",
+      "tier": "shop",
+      "class_id": "",
+      "short_desc": "回合结束时可保留 1 张手牌",
+      "icon": "sticker_crayon_box",
+      "trigger": "turn_end",
+      "params": {
+        "effects": [
+          {
+            "op": "retain_card",
+            "maximum": 1,
+            "pile": "hand",
+            "selection": "choose"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clockwork_pen",
+      "name": "发条笔",
+      "tier": "shop",
+      "class_id": "",
+      "short_desc": "第 3 回合开始时对全体敌人造成 22 伤害",
+      "icon": "damage",
+      "trigger": "turn_start",
+      "params": {
+        "turn": 3,
+        "effects": [
+          {
+            "op": "damage",
+            "amount": 22,
+            "aoe": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "sugar_jar",
+      "name": "方糖罐",
+      "tier": "shop",
+      "class_id": "",
+      "short_desc": "拾取时最大生命 +14，并回复 14 生命",
+      "icon": "heart",
+      "trigger": "pickup",
+      "params": {
+        "effects": [
+          {
+            "op": "gain_max_hp",
+            "amount": 14
+          },
+          {
+            "op": "heal",
+            "amount": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "boss_coffee_pot",
+      "name": "浓墨咖啡壶",
+      "tier": "boss",
+      "class_id": "",
+      "short_desc": "每回合能量 +1，休息处无法回血",
+      "icon": "rest",
+      "trigger": "passive",
+      "params": {
+        "effects": [
+          {
+            "op": "on",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "energy",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "op": "disable_rest_heal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boss_angry_pen",
+      "name": "暴躁钢笔",
+      "tier": "boss",
+      "class_id": "",
+      "short_desc": "每回合能量 +1，开战时全体敌人获得 1 力量",
+      "icon": "damage",
+      "trigger": "passive",
+      "params": {
+        "effects": [
+          {
+            "op": "on",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "energy",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "op": "on",
+            "trigger": "opening",
+            "effects": [
+              {
+                "op": "strength",
+                "amount": 1,
+                "target": "all_enemies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "boss_velvet_pad",
+      "name": "天鹅绒画垫",
+      "tier": "boss",
+      "class_id": "",
+      "short_desc": "每回合能量 +1，每回合最多打出 6 张牌",
+      "icon": "block",
+      "trigger": "passive",
+      "params": {
+        "effects": [
+          {
+            "op": "on",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "energy",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "op": "turn_card_limit",
+            "amount": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "boss_star_crown",
+      "name": "群星纸冠",
+      "tier": "boss",
+      "class_id": "",
+      "short_desc": "每回合能量 +1，首回合获得 2 星辰，战后卡牌奖励少 1 项",
+      "icon": "elite",
+      "trigger": "passive",
+      "params": {
+        "effects": [
+          {
+            "op": "on",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "energy",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "op": "on",
+            "trigger": "opening",
+            "effects": [
+              {
+                "op": "stars",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "op": "on",
+            "trigger": "card_reward",
+            "effects": [
+              {
+                "op": "choices_delta",
+                "amount": -1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "boss_mega_backpack",
+      "name": "超大画具包",
+      "tier": "boss",
+      "class_id": "",
+      "short_desc": "最大生命 +10，每回合多抽 1 张牌，药水栏位 +1",
+      "icon": "treasure",
+      "trigger": "passive",
+      "params": {
+        "effects": [
+          {
+            "op": "on",
+            "trigger": "pickup",
+            "effects": [
+              {
+                "op": "gain_max_hp",
+                "amount": 10
+              }
+            ]
+          },
+          {
+            "op": "on",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "draw",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "op": "potion_slots",
+            "amount": 1,
+            "maximum": 5
+          }
+        ]
+      }
+    }
+  ],
+  "ancients": [
+    {
+      "id": "ancient_rare_card",
+      "name": "画灵的珍藏",
+      "tier": "ancient",
+      "class_id": "",
+      "short_desc": "获得随机 1 张本职业稀有牌",
+      "icon": "sticker_star",
+      "trigger": "act_start",
+      "params": {
+        "effects": [
+          {
+            "op": "add_card",
+            "rarity": "rare",
+            "pool": "class",
+            "pile": "deck",
+            "selection": "random",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ancient_gold",
+      "name": "金箔红包",
+      "tier": "ancient",
+      "class_id": "",
+      "short_desc": "获得 100 金币",
+      "icon": "treasure",
+      "trigger": "act_start",
+      "params": {
+        "effects": [
+          {
+            "op": "gain_gold",
+            "amount": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "ancient_seal",
+      "name": "虹彩印记",
+      "tier": "ancient",
+      "class_id": "",
+      "short_desc": "为自选的 1 张牌盖上自选附魔",
+      "icon": "sticker_crayon_box",
+      "trigger": "act_start",
+      "params": {
+        "effects": [
+          {
+            "op": "enchant_card",
+            "pile": "deck",
+            "count": 1,
+            "selection": "choose",
+            "enchantment": "choose_eligible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ancient_exchange",
+      "name": "旧贴换珍品",
+      "tier": "ancient",
+      "class_id": "",
+      "short_desc": "用自选的 1 枚遗物换取随机 1 枚稀有遗物",
+      "icon": "elite",
+      "trigger": "act_start",
+      "params": {
+        "effects": [
+          {
+            "op": "exchange_relic",
+            "count": 1,
+            "selection": "choose",
+            "reward_tier": "rare"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ancient_eraser",
+      "name": "画灵的橡皮",
+      "tier": "ancient",
+      "class_id": "",
+      "short_desc": "选择并移除 2 张初始牌",
+      "icon": "sticker_eraser_crumb",
+      "trigger": "act_start",
+      "params": {
+        "effects": [
+          {
+            "op": "remove_card",
+            "pile": "deck",
+            "count": 2,
+            "rarity": "starter",
+            "selection": "choose"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ancient_heart",
+      "name": "装订红线",
+      "tier": "ancient",
+      "class_id": "",
+      "short_desc": "最大生命 +10",
+      "icon": "heart",
+      "trigger": "act_start",
+      "params": {
+        "effects": [
+          {
+            "op": "gain_max_hp",
+            "amount": 10
+          }
+        ]
+      }
+    }
+  ]
+}

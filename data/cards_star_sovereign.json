@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "ss_strike",
+    "class_id": "star_sovereign",
+    "name": "星笔点刺",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_crayon_poke.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "ss_defend",
+    "class_id": "star_sovereign",
+    "name": "王冠侧挡",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8",
+    "exhaust": false
+  },
+  {
+    "id": "ss_star_tap",
+    "class_id": "star_sovereign",
+    "name": "轻敲星铃",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "stars",
+        "amount": 2
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "星辰2 / 抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "stars",
+        "amount": 3
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "星辰3 / 抽牌1",
+    "exhaust": false
+  },
+  {
+    "id": "ss_forge_start",
+    "class_id": "star_sovereign",
+    "name": "起笔铸锋",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "forge",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "锻笔5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "forge",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "锻笔8",
+    "exhaust": false
+  },
+  {
+    "id": "ss_comet",
+    "class_id": "star_sovereign",
+    "name": "拖尾彗星",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_meteor_crayon.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害7 / 星辰1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害10 / 星辰1",
+    "exhaust": false
+  },
+  {
+    "id": "ss_hem",
+    "class_id": "star_sovereign",
+    "name": "披风折边",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 6
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡6 / 星辰1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 9
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡9 / 星辰1",
+    "exhaust": false
+  },
+  {
+    "id": "ss_chisel",
+    "class_id": "star_sovereign",
+    "name": "小锤修锋",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      },
+      {
+        "op": "forge",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害5 / 锻笔3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      },
+      {
+        "op": "forge",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害8 / 锻笔3",
+    "exhaust": false
+  },
+  {
+    "id": "ss_bead",
+    "class_id": "star_sovereign",
+    "name": "冠上珍珠",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "stars",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "星辰2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "stars",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "星辰3",
+    "exhaust": true
+  },
+  {
+    "id": "ss_ray",
+    "class_id": "star_sovereign",
+    "name": "星灯射线",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_cosmic_beam.png",
+    "cost": 0,
+    "star_cost": 1,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害9",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 1,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 12
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害12",
+    "exhaust": false
+  },
+  {
+    "id": "ss_dust",
+    "class_id": "star_sovereign",
+    "name": "星屑抛洒",
+    "type": "attack",
+    "rarity": "common",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 1,
+    "star_cost": 1,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "ss_edict",
+    "class_id": "star_sovereign",
+    "name": "展卷宣读",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 2
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "抽牌2 / 星辰1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "抽牌3 / 星辰1",
+    "exhaust": false
+  },
+  {
+    "id": "ss_hilt",
+    "class_id": "star_sovereign",
+    "name": "加粗笔杆",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "forge",
+        "amount": 4
+      },
+      {
+        "op": "block",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "锻笔4 / 格挡4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "forge",
+        "amount": 6
+      },
+      {
+        "op": "block",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "锻笔6 / 格挡4",
+    "exhaust": false
+  },
+  {
+    "id": "ss_glint",
+    "class_id": "star_sovereign",
+    "name": "闪烁笔尖",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_glitter_dust.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      },
+      {
+        "op": "vulnerable",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6 / 易伤1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      },
+      {
+        "op": "vulnerable",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害8 / 易伤1",
+    "exhaust": false
+  },
+  {
+    "id": "ss_button",
+    "class_id": "star_sovereign",
+    "name": "星扣",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_mini_star",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "获得1小星星",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "add_card",
+        "amount": 2,
+        "count": 2,
+        "id": "token_mini_star",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "获得2小星星",
+    "exhaust": true
+  },
+  {
+    "id": "ss_orbit",
+    "class_id": "star_sovereign",
+    "name": "绕冠星轨",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "star_regen",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "回合初星辰1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "star_regen",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "回合初星辰2",
+    "exhaust": false
+  },
+  {
+    "id": "ss_mint",
+    "class_id": "star_sovereign",
+    "name": "铸星炉",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 1,
+    "star_cost": 2,
+    "effects": [
+      {
+        "op": "forge",
+        "amount": 8
+      }
+    ],
+    "keywords": [],
+    "short_desc": "锻笔8",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 2,
+    "upgraded_effects": [
+      {
+        "op": "forge",
+        "amount": 12
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "锻笔12",
+    "exhaust": false
+  },
+  {
+    "id": "ss_prism",
+    "class_id": "star_sovereign",
+    "name": "天幕折光",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_cosmic_beam.png",
+    "cost": 1,
+    "star_cost": 1,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害7 / 虚弱1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 1,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      },
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害10 / 虚弱1",
+    "exhaust": false
+  },
+  {
+    "id": "ss_scepter",
+    "class_id": "star_sovereign",
+    "name": "权杖授勋",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 0,
+    "star_cost": 2,
+    "effects": [
+      {
+        "op": "strength",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "力量2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 2,
+    "upgraded_effects": [
+      {
+        "op": "strength",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "力量3",
+    "exhaust": true
+  },
+  {
+    "id": "ss_velvet",
+    "class_id": "star_sovereign",
+    "name": "绒面星袍",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 1,
+    "star_cost": 1,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 12
+      }
+    ],
+    "keywords": [
+      "retain"
+    ],
+    "short_desc": "格挡12",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 1,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 16
+      }
+    ],
+    "upgraded_keywords": [
+      "retain"
+    ],
+    "upgraded_short_desc": "格挡16",
+    "exhaust": false
+  },
+  {
+    "id": "ss_sidereal",
+    "class_id": "star_sovereign",
+    "name": "校准星盘",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_inspiration.png",
+    "cost": 0,
+    "star_cost": 2,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "抽牌2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 2,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "抽牌3",
+    "exhaust": false
+  },
+  {
+    "id": "ss_tongs",
+    "class_id": "star_sovereign",
+    "name": "火钳夹铸",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "forge",
+        "amount": 7
+      }
+    ],
+    "keywords": [],
+    "short_desc": "随机消耗手牌1 / 锻笔7",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "forge",
+        "amount": 10
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "随机消耗手牌1 / 锻笔10",
+    "exhaust": false
+  },
+  {
+    "id": "ss_aurora",
+    "class_id": "star_sovereign",
+    "name": "极光小样",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_rainbow_splash.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "add_card",
+        "amount": 2,
+        "count": 2,
+        "id": "token_paint_splash",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "获得2泼彩",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "add_card",
+        "amount": 3,
+        "count": 3,
+        "id": "token_paint_splash",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "获得3泼彩",
+    "exhaust": false
+  },
+  {
+    "id": "ss_nightfall",
+    "class_id": "star_sovereign",
+    "name": "夜幕落款",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_cosmic_beam.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 15
+      },
+      {
+        "op": "stars",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害15 / 星辰2",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 20
+      },
+      {
+        "op": "stars",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害20 / 星辰2",
+    "exhaust": false
+  },
+  {
+    "id": "ss_constellation",
+    "class_id": "star_sovereign",
+    "name": "连星点图",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 1,
+    "star_cost": 1,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "hits": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害4×3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 1,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 5,
+        "hits": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害5×3",
+    "exhaust": false
+  },
+  {
+    "id": "ss_coronet",
+    "class_id": "star_sovereign",
+    "name": "星冠内衬",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 1,
+    "star_cost": 1,
+    "effects": [
+      {
+        "op": "end_block",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "回合末格挡4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 1,
+    "upgraded_effects": [
+      {
+        "op": "end_block",
+        "amount": 6
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "回合末格挡6",
+    "exhaust": false
+  },
+  {
+    "id": "ss_ephemeris",
+    "class_id": "star_sovereign",
+    "name": "明日星历",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_inspiration.png",
+    "cost": 0,
+    "star_cost": 2,
+    "effects": [
+      {
+        "op": "next_energy",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "下回合能量2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 2,
+    "upgraded_effects": [
+      {
+        "op": "next_energy",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "下回合能量3",
+    "exhaust": true
+  },
+  {
+    "id": "ss_mirror",
+    "class_id": "star_sovereign",
+    "name": "镜湖映星",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "stars",
+        "amount": 2
+      },
+      {
+        "op": "blur",
+        "amount": 1
+      },
+      {
+        "op": "block",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "星辰2 / 保留格挡回合1 / 格挡4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "stars",
+        "amount": 3
+      },
+      {
+        "op": "blur",
+        "amount": 1
+      },
+      {
+        "op": "block",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "星辰3 / 保留格挡回合1 / 格挡4",
+    "exhaust": false
+  },
+  {
+    "id": "ss_quench",
+    "class_id": "star_sovereign",
+    "name": "星池淬笔",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "forge",
+        "amount": 8
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "锻笔8 / 抽牌2",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "forge",
+        "amount": 10
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "锻笔10 / 抽牌2",
+    "exhaust": false
+  },
+  {
+    "id": "ss_nova",
+    "class_id": "star_sovereign",
+    "name": "新星爆闪",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_cosmic_beam.png",
+    "cost": 2,
+    "star_cost": 3,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 21
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害21",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 3,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 27
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害27",
+    "exhaust": false
+  },
+  {
+    "id": "ss_empire",
+    "class_id": "star_sovereign",
+    "name": "群星加冕",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "star_regen",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "回合初星辰3",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "star_regen",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "回合初星辰4",
+    "exhaust": false
+  },
+  {
+    "id": "ss_masterwork",
+    "class_id": "star_sovereign",
+    "name": "御笔亲铸",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_forge_sword.png",
+    "cost": 2,
+    "star_cost": 3,
+    "effects": [
+      {
+        "op": "forge",
+        "amount": 16
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "锻笔16",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 3,
+    "upgraded_effects": [
+      {
+        "op": "forge",
+        "amount": 22
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "锻笔22",
+    "exhaust": true
+  },
+  {
+    "id": "ss_celestial",
+    "class_id": "star_sovereign",
+    "name": "天体连珠",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": -1,
+    "star_cost": 2,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 7,
+        "x_times": true
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害7×X",
+    "upgraded_cost": -1,
+    "upgraded_star_cost": 2,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 10,
+        "x_times": true
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害10×X",
+    "exhaust": false
+  },
+  {
+    "id": "ss_decree",
+    "class_id": "star_sovereign",
+    "name": "重写诏令",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_royal_crown.png",
+    "cost": 1,
+    "star_cost": 2,
+    "effects": [
+      {
+        "op": "upgrade_hand",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "升级全部手牌 / 抽牌2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 2,
+    "upgraded_effects": [
+      {
+        "op": "upgrade_hand",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "升级全部手牌 / 抽牌2",
+    "exhaust": true
+  },
+  {
+    "id": "ss_sunrise",
+    "class_id": "star_sovereign",
+    "name": "晨星登场",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_star_shower.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "stars",
+        "amount": 4
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "innate",
+      "exhaust"
+    ],
+    "short_desc": "星辰4 / 抽牌1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "stars",
+        "amount": 6
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "innate",
+      "exhaust"
+    ],
+    "upgraded_short_desc": "星辰6 / 抽牌1",
+    "exhaust": true
+  },
+  {
+    "id": "ss_eclipse",
+    "class_id": "star_sovereign",
+    "name": "日蚀护印",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_cosmic_beam.png",
+    "cost": 1,
+    "star_cost": 3,
+    "effects": [
+      {
+        "op": "intangible",
+        "amount": 1
+      },
+      {
+        "op": "forge",
+        "amount": 6
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "无实体1 / 锻笔6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 3,
+    "upgraded_effects": [
+      {
+        "op": "intangible",
+        "amount": 1
+      },
+      {
+        "op": "forge",
+        "amount": 10
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "无实体1 / 锻笔10",
+    "exhaust": true
+  },
+  {
+    "id": "ss_twin",
+    "class_id": "star_sovereign",
+    "name": "双星并耀",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_cosmic_beam.png",
+    "cost": 1,
+    "star_cost": 2,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "replay"
+    ],
+    "short_desc": "伤害7 / 星辰1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 2,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      },
+      {
+        "op": "stars",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "replay"
+    ],
+    "upgraded_short_desc": "伤害10 / 星辰1",
+    "exhaust": false
+  }
+]

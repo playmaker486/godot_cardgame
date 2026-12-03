@@ -8,13 +8,21 @@ const PINK := Color("#FF8496")
 const BLUE := Color("#8BD4F0")
 const MINT := Color("#97DDB7")
 const BUTTER := Color("#FFE59B")
-const STATUS := {"strength": "力量", "vulnerable": "易伤", "weak": "虚弱"}
+const STATUS := {"strength": BUTTER, "dexterity": MINT, "focus": BLUE, "vulnerable": PINK,
+	"weak": BLUE, "frail": Color("#EDD0C3"), "poison": MINT, "doom": Color("#CCB6EB"),
+	"thorns": MINT, "metallicize": Color("#CED8E3"), "artifact": BUTTER, "intangible": Color("#E1D5EF"),
+	"ritual": PINK, "barricade": BLUE, "blur": BLUE}
+const STATUS_COLUMNS := 5
+const INTENT_ICONS := {"heal_self": "heart", "split_or_summon": "osty", "steal_gold": "gold",
+	"add_status_card": "frail", "temp_strength": "strength"}
 
 var stats: Dictionary
 var intents: Array = []
 var target_vulnerable := 0
 var targeted := false
 var is_hero := false
+var is_osty := false
+var active: Array = []
 var actor := Control.new()
 var sprite := TextureRect.new()
 var flash := ShaderMaterial.new()
@@ -24,13 +32,23 @@ var popup_count := 0
 var thick := FontVariation.new()
 
 
-func configure(id: String, slot: int) -> void:
-	is_hero = slot < 0
+func configure(id: String, slot: int, companion := false) -> void:
+	is_osty = companion
+	is_hero = slot < 0 and not is_osty
 	size = BASE
 	mouse_filter = MOUSE_FILTER_IGNORE
 	actor.mouse_filter = MOUSE_FILTER_IGNORE
 	add_child(actor)
-	sprite.texture = DataDB.texture("res://assets/art/sprites/hero_battle.png" if is_hero else DataDB.enemies[id].art)
+	var path: String
+	if is_osty:
+		path = "res://assets/art/sprites/osty_sprite.png"
+		scale = Vector2.ONE * 0.62
+	elif is_hero:
+		path = DataDB.classes[GameState.class_id].sprite
+	else:
+		path = DataDB.enemies[id].art
+	sprite.texture = DataDB.texture(path)
+	set_process(false)
 	sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	sprite.position = Vector2(0, 36)
@@ -55,16 +73,25 @@ func configure(id: String, slot: int) -> void:
 
 
 func display(values: Dictionary, upcoming: Array, vulnerability: int) -> void:
-	stats = values
+	stats = values.duplicate()
+	stats.strength = int(stats.get("strength", 0)) + int(stats.get("temp_strength", 0))
+	active = STATUS.keys().filter(func(key): return stats.get(key, 0) != 0)
+	set_process(stats.get("doom", 0) >= stats.hp and stats.hp > 0)
+	if is_osty:
+		sprite.modulate.a = 1.0 if stats.hp > 0 else 0.42
 	intents = upcoming
 	target_vulnerable = vulnerability
+	queue_redraw()
+
+
+func _process(_delta: float) -> void:
 	queue_redraw()
 
 
 func lunge() -> void:
 	if motion:
 		motion.kill()
-	var dir := 1 if is_hero else -1
+	var dir := 1 if is_hero or is_osty else -1
 	motion = create_tween()
 	motion.tween_property(actor, "position", Vector2(34 * dir, -8), 0.09).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
 	motion.tween_property(actor, "position", Vector2.ZERO, 0.19).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
@@ -111,7 +138,7 @@ func popup(kind: String, amount: int) -> void:
 			if kind == "absorbed":
 				prefix = "-"
 		"heal": color = MINT
-	if kind in ["block", "absorbed", "strength", "vulnerable", "weak"]:
+	if kind in STATUS or kind in ["block", "absorbed"]:
 		label.draw.connect(func():
 			DoodleTheme.Icons.draw(label, kind, Vector2(-16, label.size.y / 2), 26)
 		)
@@ -146,29 +173,34 @@ func _draw() -> void:
 		return
 	if not intents.is_empty():
 		_draw_intent()
-	var hp_rect := Rect2(40 if stats.block == 0 else 11, 273, 160, 26)
+	var hp_rect := Rect2(40 if stats.get("block", 0) == 0 else 11, 273, 160, 26)
 	_pill(hp_rect, Color("#F2E3D8"))
 	var life := hp_rect.grow(-3)
-	life.size.x *= float(stats.hp) / float(stats.max_hp)
+	life.size.x *= float(stats.hp) / maxf(1, stats.max_hp)
 	if life.size.x > 0:
 		var fill := StyleBoxFlat.new()
 		fill.bg_color = PINK
 		fill.set_corner_radius_all(8)
 		fill.draw(get_canvas_item(), life)
 	_center("%d/%d" % [stats.hp, stats.max_hp], hp_rect, 16)
-	if stats.block > 0:
+	if stats.get("block", 0) > 0:
 		var shield := Rect2(176, 273, 56, 26)
 		_pill(shield, BLUE)
 		DoodleTheme.Icons.draw(self, "block", shield.position + Vector2(14, 13), 19)
 		_center(str(stats.block), Rect2(198, 273, 30, 26), 16)
-	var active := STATUS.keys().filter(func(key): return stats[key] > 0)
-	var x := (BASE.x - active.size() * 80 + 4) / 2
-	for key in active:
-		var badge := Rect2(x, 305, 76, 23)
-		_pill(badge, {"strength": BUTTER, "weak": BLUE, "vulnerable": PINK}[key])
-		DoodleTheme.Icons.draw(self, key, badge.position + Vector2(13, 11.5), 17)
-		_center("%s %d" % [STATUS[key], stats[key]], Rect2(x + 21, 305, 50, 23), 13)
-		x += 80
+	for i in active.size():
+		var key: String = active[i]
+		var row := floori(float(i) / STATUS_COLUMNS)
+		var count := mini(STATUS_COLUMNS, active.size() - row * STATUS_COLUMNS)
+		var x := (BASE.x - count * 46 + 3) * 0.5 + (i % STATUS_COLUMNS) * 46
+		var badge := Rect2(x, 305 + row * 23, 43, 20)
+		var tint: Color = STATUS[key]
+		if key == "doom" and is_processing():
+			tint = tint.lerp(Color("#9552CE"), 0.5 + 0.5 * sin(Time.get_ticks_msec() * 0.008))
+		_pill(badge, tint)
+		DoodleTheme.Icons.draw(self, key, badge.position + Vector2(10, 10), 16)
+		var amount := str(int(stats[key]))
+		_center(amount, Rect2(badge.position + Vector2(18, 0), Vector2(24, 20)), 13 if amount.length() < 3 else 10)
 
 
 func _draw_intent() -> void:
@@ -176,7 +208,7 @@ func _draw_intent() -> void:
 	var widths := PackedFloat32Array()
 	var total := 0.0
 	for effect: Dictionary in intents:
-		var amount := int(effect.amount)
+		var amount := int(effect.get("amount", 1))
 		if effect.op == "damage":
 			amount = Battle.attack_damage(amount, stats.strength, stats.weak, target_vulnerable)
 		var value := str(amount)
@@ -191,7 +223,7 @@ func _draw_intent() -> void:
 		var op: String = intents[i].op
 		var rect := Rect2(x, 0, widths[i], 32)
 		_pill(rect, {"damage": PINK, "block": BLUE}.get(op, BUTTER))
-		DoodleTheme.Icons.draw(self, op, rect.position + Vector2(16, 16), 23)
+		DoodleTheme.Icons.draw(self, INTENT_ICONS.get(op, op), rect.position + Vector2(16, 16), 23)
 		_center(entries[i], Rect2(x + 28, 0, widths[i] - 34, 32), 20)
 		x += widths[i] + 5
 
@@ -207,7 +239,5 @@ func _center(value: String, rect: Rect2, font_size: int) -> void:
 
 
 func badge_bottom() -> float:
-	for key in STATUS:
-		if stats.get(key, 0) > 0:
-			return position.y + 328
-	return position.y + 299
+	var bottom := 299 if active.is_empty() else 302 + ceili(float(active.size()) / STATUS_COLUMNS) * 23
+	return position.y + bottom * scale.y

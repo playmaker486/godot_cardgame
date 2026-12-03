@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "gp_strike",
+    "class_id": "ghost_puppeteer",
+    "name": "木柄轻敲",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_crayon_poke.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "gp_defend",
+    "class_id": "ghost_puppeteer",
+    "name": "牵线回护",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8",
+    "exhaust": false
+  },
+  {
+    "id": "gp_poke_hand",
+    "class_id": "ghost_puppeteer",
+    "name": "手偶戳戳",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 9
+      }
+    ],
+    "keywords": [],
+    "short_desc": "幽灵手伤害9",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 13
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "幽灵手伤害13",
+    "exhaust": false
+  },
+  {
+    "id": "gp_hex_mark",
+    "class_id": "ghost_puppeteer",
+    "name": "沙漏刻印",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doom_clock.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "doom",
+        "amount": 7
+      }
+    ],
+    "keywords": [],
+    "short_desc": "厄运7",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "doom",
+        "amount": 10
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "厄运10",
+    "exhaust": false
+  },
+  {
+    "id": "gp_stitch",
+    "class_id": "ghost_puppeteer",
+    "name": "补一针",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "summon",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "召唤生命6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "summon",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "召唤生命9",
+    "exhaust": false
+  },
+  {
+    "id": "gp_bell",
+    "class_id": "ghost_puppeteer",
+    "name": "点灯迎客",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_soul",
+        "pile": "hand"
+      },
+      {
+        "op": "block",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "获得1灵光 / 格挡3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_soul",
+        "pile": "hand"
+      },
+      {
+        "op": "block",
+        "amount": 6
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "获得1灵光 / 格挡6",
+    "exhaust": false
+  },
+  {
+    "id": "gp_slap",
+    "class_id": "ghost_puppeteer",
+    "name": "正反拍",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 4,
+        "hits": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "幽灵手伤害4×2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 6,
+        "hits": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "幽灵手伤害6×2",
+    "exhaust": false
+  },
+  {
+    "id": "gp_sand",
+    "class_id": "ghost_puppeteer",
+    "name": "漏沙",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doom_clock.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      },
+      {
+        "op": "doom",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害5 / 厄运4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      },
+      {
+        "op": "doom",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害8 / 厄运4",
+    "exhaust": false
+  },
+  {
+    "id": "gp_sleeve",
+    "class_id": "ghost_puppeteer",
+    "name": "长袖藏手",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      },
+      {
+        "op": "summon",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5 / 召唤生命3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 7
+      },
+      {
+        "op": "summon",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡7 / 召唤生命5",
+    "exhaust": false
+  },
+  {
+    "id": "gp_beckon",
+    "class_id": "ghost_puppeteer",
+    "name": "招手",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "summon",
+        "amount": 3
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "召唤生命3",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "summon",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "召唤生命5",
+    "exhaust": true
+  },
+  {
+    "id": "gp_snip",
+    "class_id": "ghost_puppeteer",
+    "name": "剪断牵线",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4
+      },
+      {
+        "op": "doom",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害4 / 厄运2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      },
+      {
+        "op": "doom",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害6 / 厄运2",
+    "exhaust": false
+  },
+  {
+    "id": "gp_dim",
+    "class_id": "ghost_puppeteer",
+    "name": "暗台灯",
+    "type": "skill",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "weak",
+        "amount": 2
+      },
+      {
+        "op": "doom",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "虚弱2 / 厄运3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "weak",
+        "amount": 3
+      },
+      {
+        "op": "doom",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "虚弱3 / 厄运3",
+    "exhaust": false
+  },
+  {
+    "id": "gp_cue",
+    "class_id": "ghost_puppeteer",
+    "name": "换场铃",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 2
+      },
+      {
+        "op": "next_draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "抽牌2 / 下回合额外抽1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      },
+      {
+        "op": "next_draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "抽牌3 / 下回合额外抽1",
+    "exhaust": false
+  },
+  {
+    "id": "gp_sweep",
+    "class_id": "ghost_puppeteer",
+    "name": "幕布横扫",
+    "type": "attack",
+    "rarity": "common",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 6,
+        "aoe": true
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：幽灵手伤害6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 9,
+        "aoe": true
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：幽灵手伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "gp_marionette",
+    "class_id": "ghost_puppeteer",
+    "name": "木偶谢幕",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_doom_clock.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "doom",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：厄运6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "doom",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：厄运9",
+    "exhaust": false
+  },
+  {
+    "id": "gp_basting",
+    "class_id": "ghost_puppeteer",
+    "name": "紧急缝补",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 3
+      },
+      {
+        "op": "summon",
+        "amount": 9
+      }
+    ],
+    "keywords": [],
+    "short_desc": "失去生命3 / 召唤生命9",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 3
+      },
+      {
+        "op": "summon",
+        "amount": 13
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "失去生命3 / 召唤生命13",
+    "exhaust": false
+  },
+  {
+    "id": "gp_pendulum",
+    "class_id": "ghost_puppeteer",
+    "name": "钟摆重击",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doom_clock.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 12
+      },
+      {
+        "op": "doom",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "幽灵手伤害12 / 厄运6",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 16
+      },
+      {
+        "op": "doom",
+        "amount": 6
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "幽灵手伤害16 / 厄运6",
+    "exhaust": false
+  },
+  {
+    "id": "gp_knuckles",
+    "class_id": "ghost_puppeteer",
+    "name": "指节齐鸣",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 3,
+        "hits": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "幽灵手伤害3×3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 4,
+        "hits": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "幽灵手伤害4×3",
+    "exhaust": false
+  },
+  {
+    "id": "gp_lanterns",
+    "class_id": "ghost_puppeteer",
+    "name": "双盏魂灯",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "add_card",
+        "amount": 2,
+        "count": 2,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "获得2灵光",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "add_card",
+        "amount": 3,
+        "count": 3,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "获得3灵光",
+    "exhaust": true
+  },
+  {
+    "id": "gp_curtain",
+    "class_id": "ghost_puppeteer",
+    "name": "帷幕渐暗",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "weak",
+        "amount": 1
+      },
+      {
+        "op": "doom",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：虚弱1 / 厄运4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "weak",
+        "amount": 2
+      },
+      {
+        "op": "doom",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：虚弱2 / 厄运4",
+    "exhaust": false
+  },
+  {
+    "id": "gp_palm",
+    "class_id": "ghost_puppeteer",
+    "name": "掌心压顶",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 0,
+        "use_osty_hp": true
+      }
+    ],
+    "keywords": [],
+    "short_desc": "手偶造成其生命值伤害",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 4,
+        "use_osty_hp": true
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "手偶造成其生命值伤害+4",
+    "exhaust": false
+  },
+  {
+    "id": "gp_hem",
+    "class_id": "ghost_puppeteer",
+    "name": "加固袖口",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "metallicize",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "硬壳3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "metallicize",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "硬壳5",
+    "exhaust": false
+  },
+  {
+    "id": "gp_whisper",
+    "class_id": "ghost_puppeteer",
+    "name": "耳边报幕",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doom_clock.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "doom",
+        "amount": 5
+      }
+    ],
+    "keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "short_desc": "厄运5",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "doom",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "upgraded_short_desc": "厄运8",
+    "exhaust": true
+  },
+  {
+    "id": "gp_grease",
+    "class_id": "ghost_puppeteer",
+    "name": "润滑关节",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_tape_patch.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "summon",
+        "amount": 5
+      },
+      {
+        "op": "energy",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "召唤生命5 / 能量1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "summon",
+        "amount": 8
+      },
+      {
+        "op": "energy",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "召唤生命8 / 能量1",
+    "exhaust": false
+  },
+  {
+    "id": "gp_procession",
+    "class_id": "ghost_puppeteer",
+    "name": "巡夜行列",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      },
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害8 / 获得1灵光",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 11
+      },
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害11 / 获得1灵光",
+    "exhaust": false
+  },
+  {
+    "id": "gp_understudy",
+    "class_id": "ghost_puppeteer",
+    "name": "替身上台",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "summon",
+        "amount": 12
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "召唤生命12 / 抽牌1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "summon",
+        "amount": 16
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "召唤生命16 / 抽牌1",
+    "exhaust": false
+  },
+  {
+    "id": "gp_afterlife",
+    "class_id": "ghost_puppeteer",
+    "name": "余魂烛台",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "feel_no_pain",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "消耗时格挡3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "feel_no_pain",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "消耗时格挡5",
+    "exhaust": false
+  },
+  {
+    "id": "gp_burial",
+    "class_id": "ghost_puppeteer",
+    "name": "埋下旧页",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_exhaust_burn.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "随机消耗手牌1 / 获得1灵光",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "add_card",
+        "amount": 2,
+        "count": 2,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "随机消耗手牌1 / 获得2灵光",
+    "exhaust": false
+  },
+  {
+    "id": "gp_midnight",
+    "class_id": "ghost_puppeteer",
+    "name": "午夜报时",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_doom_clock.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "doom",
+        "amount": 15
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "全敌：厄运15",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "doom",
+        "amount": 21
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "全敌：厄运21",
+    "exhaust": true
+  },
+  {
+    "id": "gp_giant",
+    "class_id": "ghost_puppeteer",
+    "name": "巨偶起身",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "summon",
+        "amount": 18
+      }
+    ],
+    "keywords": [
+      "retain"
+    ],
+    "short_desc": "召唤生命18",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "summon",
+        "amount": 24
+      }
+    ],
+    "upgraded_keywords": [
+      "retain"
+    ],
+    "upgraded_short_desc": "召唤生命24",
+    "exhaust": false
+  },
+  {
+    "id": "gp_encore",
+    "class_id": "ghost_puppeteer",
+    "name": "安可返场",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 6
+      },
+      {
+        "op": "summon",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "replay"
+    ],
+    "short_desc": "幽灵手伤害6 / 召唤生命2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 9
+      },
+      {
+        "op": "summon",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [
+      "replay"
+    ],
+    "upgraded_short_desc": "幽灵手伤害9 / 召唤生命2",
+    "exhaust": false
+  },
+  {
+    "id": "gp_veil",
+    "class_id": "ghost_puppeteer",
+    "name": "幽灵纱幕",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_shadow_cloak.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "intangible",
+        "amount": 1
+      },
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "无实体1 / 获得1灵光",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "intangible",
+        "amount": 1
+      },
+      {
+        "op": "add_card",
+        "amount": 1,
+        "count": 1,
+        "id": "token_soul",
+        "pile": "hand"
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "无实体1 / 获得1灵光",
+    "exhaust": true
+  },
+  {
+    "id": "gp_requiem",
+    "class_id": "ghost_puppeteer",
+    "name": "安魂合唱",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_soul_lantern.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "dark_embrace",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "消耗时抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "dark_embrace",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "消耗时抽牌1",
+    "exhaust": false
+  },
+  {
+    "id": "gp_contract",
+    "class_id": "ghost_puppeteer",
+    "name": "沙漏契约",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doom_clock.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 4
+      },
+      {
+        "op": "doom",
+        "amount": 13
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "失去生命4 / 厄运13",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 4
+      },
+      {
+        "op": "doom",
+        "amount": 18
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "失去生命4 / 厄运18",
+    "exhaust": true
+  },
+  {
+    "id": "gp_finale",
+    "class_id": "ghost_puppeteer",
+    "name": "十指齐落",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_ghost_slap.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "osty_attack",
+        "amount": 5,
+        "hits": 3,
+        "aoe": true
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：幽灵手伤害5×3",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "osty_attack",
+        "amount": 7,
+        "hits": 3,
+        "aoe": true
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：幽灵手伤害7×3",
+    "exhaust": false
+  },
+  {
+    "id": "gp_heirloom",
+    "class_id": "ghost_puppeteer",
+    "name": "祖传提线架",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_summon_hand.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "summon",
+        "amount": 10
+      },
+      {
+        "op": "ritual",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "召唤生命10 / 连笔蓄力1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "summon",
+        "amount": 14
+      },
+      {
+        "op": "ritual",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "召唤生命14 / 连笔蓄力1",
+    "exhaust": false
+  }
+]

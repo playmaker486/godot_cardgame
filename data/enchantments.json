@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sharp",
+    "name": "锋利",
+    "color": "#EF6262",
+    "eligible_types": [
+      "attack"
+    ],
+    "short_desc": "伤害 +3",
+    "modifier": {
+      "timing": "static",
+      "stat": "attack_damage",
+      "amount": 3
+    }
+  },
+  {
+    "id": "nimble",
+    "name": "灵巧",
+    "color": "#55B69E",
+    "eligible_types": [
+      "skill"
+    ],
+    "short_desc": "格挡 +3",
+    "modifier": {
+      "timing": "static",
+      "stat": "card_block",
+      "amount": 3
+    }
+  },
+  {
+    "id": "swift",
+    "name": "迅捷",
+    "color": "#60BCE2",
+    "eligible_types": [
+      "attack",
+      "skill",
+      "power"
+    ],
+    "short_desc": "每战首次打出时抽 1 张牌",
+    "modifier": {
+      "op": "draw",
+      "amount": 1,
+      "timing": "first_play"
+    }
+  },
+  {
+    "id": "steady",
+    "name": "定格",
+    "color": "#6288C5",
+    "eligible_types": [
+      "attack",
+      "skill",
+      "power"
+    ],
+    "short_desc": "获得保留",
+    "modifier": {
+      "timing": "static",
+      "keyword": "retain"
+    }
+  },
+  {
+    "id": "efficient",
+    "name": "省墨",
+    "color": "#78AA55",
+    "eligible_types": [
+      "attack",
+      "skill",
+      "power"
+    ],
+    "short_desc": "每战首次打出费用 -1，最低为 0",
+    "modifier": {
+      "op": "cost_delta",
+      "amount": -1,
+      "minimum": 0,
+      "timing": "first_play"
+    }
+  },
+  {
+    "id": "replay",
+    "name": "重演",
+    "color": "#BD83DB",
+    "eligible_types": [
+      "attack",
+      "skill",
+      "power"
+    ],
+    "short_desc": "每战首次打出额外结算 1 次",
+    "modifier": {
+      "op": "replay",
+      "amount": 1,
+      "timing": "first_play"
+    }
+  },
+  {
+    "id": "slayer",
+    "name": "破颜",
+    "color": "#DB7855",
+    "eligible_types": [
+      "attack"
+    ],
+    "short_desc": "命中时施加 1 层易伤",
+    "modifier": {
+      "op": "vulnerable",
+      "amount": 1,
+      "timing": "on_hit"
+    }
+  },
+  {
+    "id": "glam",
+    "name": "闪耀",
+    "color": "#DD8FBB",
+    "eligible_types": [
+      "attack"
+    ],
+    "short_desc": "命中时施加 1 层虚弱",
+    "modifier": {
+      "op": "weak",
+      "amount": 1,
+      "timing": "on_hit"
+    }
+  },
+  {
+    "id": "starlit",
+    "name": "星光",
+    "color": "#F1BE54",
+    "eligible_types": [
+      "attack",
+      "skill",
+      "power"
+    ],
+    "short_desc": "打出时星冠画师获得 1 星辰，其他职业获得 2 格挡",
+    "modifier": {
+      "op": "stars",
+      "amount": 1,
+      "if_class": "star_sovereign",
+      "otherwise": {
+        "op": "block",
+        "amount": 2
+      },
+      "timing": "on_play"
+    }
+  },
+  {
+    "id": "loyal",
+    "name": "贴身",
+    "color": "#ED9975",
+    "eligible_types": [
+      "attack",
+      "skill",
+      "power"
+    ],
+    "short_desc": "获得固有",
+    "modifier": {
+      "timing": "static",
+      "keyword": "innate"
+    }
+  }
+]

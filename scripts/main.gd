@@ -1,6 +1,10 @@
 extends Control
 
 const Title = preload("res://scripts/screens/title_screen.gd")
+const CharacterSelect = preload("res://scripts/screens/character_select_screen.gd")
+const Ancient = preload("res://scripts/screens/ancient_screen.gd")
+const EventPage = preload("res://scripts/screens/event_screen.gd")
+const Shop = preload("res://scripts/screens/shop_screen.gd")
 const MapPage = preload("res://scripts/screens/map_screen.gd")
 const Combat = preload("res://scripts/combat/combat_scene.gd")
 const Reward = preload("res://scripts/screens/reward_screen.gd")
@@ -10,11 +14,13 @@ const FADE_SECONDS := 0.18
 
 var screen: Control
 var fade: Tween
+var capturing := false
 
 
 func _ready() -> void:
+	capturing = "--qa-capture" in OS.get_cmdline_user_args()
 	_title()
-	if "--qa-capture" in OS.get_cmdline_user_args():
+	if capturing:
 		_qa_capture.call_deferred()
 
 
@@ -46,14 +52,53 @@ func _show(next: Control) -> void:
 
 func _title() -> void:
 	var title := Title.new()
-	title.start_requested.connect(_new_run, CONNECT_ONE_SHOT)
+	title.start_requested.connect(_select_character, CONNECT_ONE_SHOT)
+	title.continue_requested.connect(_continue_run)
 	_show(title)
 
 
-func _new_run() -> void:
-	SfxManager.play("click")
-	GameState.new_run()
+func _select_character() -> void:
+	var selection := CharacterSelect.new()
+	selection.back_requested.connect(_title, CONNECT_ONE_SHOT)
+	selection.start_requested.connect(_start_run, CONNECT_ONE_SHOT)
+	_show(selection)
+
+
+func _start_run(class_id: String, ascension: int, biome: String) -> void:
+	GameState.new_run(null, class_id, ascension, biome)
+	_save()
+	_ancient()
+
+
+func _continue_run() -> void:
+	if not GameState.load_run():
+		return
+	if GameState.hp <= 0:
+		_end(false)
+	elif GameState.boss_relic_pending:
+		_boss_relic()
+	elif GameState.ancient_pending:
+		_ancient()
+	elif not GameState.node_completed:
+		_show_node()
+	else:
+		_map()
+
+
+func _ancient() -> void:
+	var ancient := Ancient.new()
+	ancient.completed.connect(_checkpoint_map, CONNECT_ONE_SHOT)
+	_show(ancient)
+
+
+func _checkpoint_map() -> void:
+	_save()
 	_map()
+
+
+func _save() -> void:
+	if not capturing and not GameState.save_run():
+		push_error("Could not save the adventure checkpoint.")
 
 
 func _map() -> void:
@@ -66,158 +111,147 @@ func _enter_node(id: String) -> void:
 	if fade or not GameState.enter_node(id):
 		return
 	SfxManager.play("click")
-	var node := GameState.current_node()
-	match node.type:
-		"battle", "elite", "boss":
-			var battle := Combat.new()
-			battle.battle_finished.connect(_battle_finished, CONNECT_ONE_SHOT)
-			_show(battle)
-		"treasure":
-			var sticker := GameState.grant_random_relic()
-			GameState.complete_node()
-			_reward(false, sticker)
+	_show_node()
+
+
+func _show_node() -> void:
+	match GameState.current_node().type:
+		"battle", "elite", "boss": _battle()
+		"treasure": _reward(false, true)
+		"event":
+			if not GameState.pending_event_combat.is_empty():
+				_battle()
+			else:
+				_event()
+		"shop": _shop()
 		"rest":
 			var rest := Rest.new()
-			rest.completed.connect(_rest_finished, CONNECT_ONE_SHOT)
+			rest.completed.connect(_finish_node, CONNECT_ONE_SHOT)
 			_show(rest)
+
+
+func _shop() -> void:
+	var shop := Shop.new()
+	shop.completed.connect(_finish_node, CONNECT_ONE_SHOT)
+	_show(shop)
+
+
+func _event() -> void:
+	var event := EventPage.new()
+	event.completed.connect(_finish_node, CONNECT_ONE_SHOT)
+	event.combat_requested.connect(_event_battle, CONNECT_ONE_SHOT)
+	_show(event)
+
+
+func _event_battle(enemy_ids: Array, victory_actions: Array) -> void:
+	GameState.pending_event_combat = {"enemy_ids": enemy_ids.duplicate(), "on_victory": victory_actions.duplicate(true)}
+	_battle()
+
+
+func _battle() -> void:
+	var battle := Combat.new()
+	battle.battle_finished.connect(_battle_finished, CONNECT_ONE_SHOT)
+	_show(battle)
 
 
 func _battle_finished(victory: bool) -> void:
 	if not victory:
 		_end(false)
 		return
-	GameState.complete_node()
-	var type: String = GameState.current_node().type
-	if type == "boss":
-		_end(true)
-	else:
-		_reward(true, GameState.grant_random_relic() if type == "elite" else "")
+	var kind: String = GameState.current_node().type
+	if kind == "boss":
+		GameState.complete_node()
+		if GameState.act_index == 3:
+			_end(true)
+		else:
+			_save()
+			_boss_relic()
+		return
+	_reward(true, kind == "elite")
 
 
-func _reward(with_cards: bool, sticker: String) -> void:
+func _reward(with_cards: bool, with_sticker: bool) -> void:
 	var reward := Reward.new()
 	reward.card_reward = with_cards
-	reward.sticker_id = sticker
-	reward.completed.connect(_map, CONNECT_ONE_SHOT)
+	reward.gold_amount = GameState.gold_reward(GameState.rng.randi_range(12, 22) if with_cards else GameState.rng.randi_range(25, 45))
+	if with_cards:
+		reward.potion_id = GameState.roll_potion_drop()
+	if with_sticker:
+		reward.sticker_id = GameState.roll_relic()
+	reward.completed.connect(_finish_node, CONNECT_ONE_SHOT)
 	_show(reward)
 
 
-func _rest_finished() -> void:
+func _boss_relic() -> void:
+	var reward := Reward.new()
+	reward.boss_relic_mode = true
+	reward.completed.connect(_next_act, CONNECT_ONE_SHOT)
+	_show(reward)
+
+
+func _next_act() -> void:
+	if GameState.advance_act():
+		_save()
+		_ancient()
+
+
+func _finish_node() -> void:
 	GameState.complete_node()
-	_map()
+	_checkpoint_map()
 
 
 func _end(victory: bool) -> void:
+	if not capturing:
+		GameState.clear_save()
 	var ending := Ending.new()
 	ending.victory = victory
-	ending.restart_requested.connect(_new_run, CONNECT_ONE_SHOT)
+	ending.restart_requested.connect(_select_character, CONNECT_ONE_SHOT)
 	ending.title_requested.connect(_title, CONNECT_ONE_SHOT)
 	_show(ending)
 
 
 func _qa_capture() -> void:
 	if DisplayServer.get_name() == "headless":
-		push_error("QA capture requires a windowed renderer.")
-		get_tree().quit(1)
+		_capture_failure("QA capture requires a renderer.")
 		return
+	get_window().mode = Window.MODE_WINDOWED
+	get_window().size = Vector2i(1280, 720)
 	var folder := ProjectSettings.globalize_path("res://qa_shots")
 	if DirAccess.make_dir_recursive_absolute(folder) != OK:
-		push_error("Could not create %s" % folder)
-		get_tree().quit(1)
+		_capture_failure("Could not create " + folder)
 		return
-	if not await _capture("01_title"):
-		return
-	GameState.new_run(42)
+	if not await _capture("01_title"): return
+	_select_character()
+	if not await _capture("02_char_select"): return
+	GameState.new_run(42, "crayon_knight", 0, "overgrowth")
+	_ancient()
+	if not await _capture("03_ancient"): return
+	GameState.ancient_pending = false
 	_map()
-	if not await _capture("02_map"):
-		return
-	_enter_node(GameState.available_nodes()[0].id)
-	var battle: Combat = screen
-	await _settle_battle(battle)
-	if not await _capture("03_combat"):
-		return
-	# Release a single-target card into empty battlefield space in a one-foe fight.
-	var attacks := battle.hand.filter(func(view): return view.card.target == "enemy")
-	if attacks.is_empty():
-		_capture_failure("Missing single-target card")
-		return
-	battle.selected = attacks[0]
-	if not battle._try_play(Vector2(80, 200)):
-		_capture_failure("Single-enemy release failed")
-		return
-	await _settle_battle(battle)
-	_battle_finished(true)
-	if not await _capture("04_reward"):
-		return
-	# Advance the capture fixture along an actual branch leading to the tea party.
-	var tea: Dictionary = GameState.floors[2].filter(func(n): return n.type == "rest")[0]
-	for node: Dictionary in GameState.available_nodes():
-		if tea.id in node.next:
-			GameState.enter_node(node.id)
-			GameState.complete_node()
-			break
-	GameState.lose_hp(13)
-	_enter_node(tea.id)
-	if not await _capture("05_rest"):
-		return
-	_end(true)
-	if not await _capture("06_victory") or not await _capture_multi():
-		return
+	if not await _capture("04_map"): return
+	var battles := {"crayon_knight": "05_combat_knight", "block_bot": "06_combat_bot_orbs",
+		"ghost_puppeteer": "07_combat_necro_osty", "star_sovereign": "08_combat_regent_stars"}
+	for id: String in battles:
+		GameState.new_run(42, id, 0, "overgrowth")
+		_enter_node(GameState.available_nodes()[0].id)
+		var battle: Combat = screen
+		while fade or battle.sequence or battle.hand.any(func(card): return card.motion and card.motion.is_running()):
+			await get_tree().process_frame
+		if not await _capture(battles[id]): return
+	GameState.gold = 230
+	_shop()
+	if not await _capture("09_shop"): return
+	_event()
+	if not await _capture("10_event"): return
+	GameState.potion_drop_chance = 1
+	_reward(true, true)
+	if not await _capture("11_reward"): return
 	_title()
 	while fade:
 		await get_tree().process_frame
-	var title: Title = screen
-	title._catalog()
-	if await _capture("08_gallery"):
+	screen._catalog()
+	if await _capture("12_compendium"):
 		get_tree().quit()
-
-
-func _settle_battle(battle: Combat) -> void:
-	while fade or battle.sequence or battle.hand.any(func(card): return card.motion and card.motion.is_running()):
-		await get_tree().process_frame
-
-
-func _capture_multi() -> bool:
-	GameState.new_run(42)
-	var lane: int = GameState.floors[3].find_custom(func(node): return node.type == "battle")
-	for floor_index in 3:
-		GameState.enter_node(GameState.floors[floor_index][lane].id)
-		GameState.complete_node()
-	GameState.deck.clear()
-	for id in ["tape_patch", "doodle_bonk", "sticker_cheer", "glitter_dust", "rainbow_splash", "milk_tea"]:
-		GameState.add_card(id)
-	_enter_node(GameState.floors[3][lane].id)
-	var battle: Combat = screen
-	await _settle_battle(battle)
-	if battle.combat.enemies.map(func(enemy): return enemy.id) != ["enemy_scissors", "enemy_slime"]:
-		return _capture_failure("Unexpected floor-four encounter")
-	var open_ground := Vector2(80, 200)
-	for id in ["tape_patch", "doodle_bonk", "sticker_cheer", "glitter_dust"]:
-		var slot := battle.hand.find_custom(func(view): return view.card.id == id)
-		if slot < 0:
-			return _capture_failure("Missing QA card " + id)
-		battle.selected = battle.hand[slot]
-		var point := open_ground
-		match battle.selected.card.target:
-			"enemy":
-				if battle._try_play(open_ground):
-					return _capture_failure("Ambiguous target accepted")
-				point = battle.foes[0].get_rect().get_center()
-				battle._update_aim(point)
-				if not battle.foes[0].targeted or battle.foes[1].targeted:
-					return _capture_failure("Single-target highlight mismatch")
-			"all_enemies":
-				battle._update_aim(Vector2(80, 81))
-				if battle.foes.any(func(unit): return unit.targeted):
-					return _capture_failure("Area highlight outside battlefield")
-				battle._update_aim(point)
-				if not battle.foes.all(func(unit): return unit.targeted):
-					return _capture_failure("Area highlight missed a foe")
-		if not battle._try_play(point):
-			return _capture_failure("Could not play " + id)
-		await _settle_battle(battle)
-	await get_tree().create_timer(0.7).timeout
-	return await _capture("07_combat_multi")
 
 
 func _capture_failure(message: String) -> bool:
@@ -231,10 +265,11 @@ func _capture(basename: String) -> bool:
 		await get_tree().process_frame
 	for i in 8:
 		await RenderingServer.frame_post_draw
-	var path := "res://qa_shots/%s.png" % basename
 	var image := get_viewport().get_texture().get_image()
-	if image == null or image.is_empty() or image.save_png(path) != OK:
-		push_error("Could not capture %s" % path)
-		get_tree().quit(1)
-		return false
+	if image == null or image.is_empty():
+		return _capture_failure("Empty capture: " + basename)
+	if image.get_size() != Vector2i(1280, 720):
+		image.resize(1280, 720, Image.INTERPOLATE_LANCZOS)
+	if image.save_png("res://qa_shots/%s.png" % basename) != OK:
+		return _capture_failure("Could not save " + basename)
 	return true

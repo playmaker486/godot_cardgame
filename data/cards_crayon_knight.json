@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "ck_strike",
+    "class_id": "crayon_knight",
+    "name": "蜡笔戳戳",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_crayon_poke.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "ck_defend",
+    "class_id": "crayon_knight",
+    "name": "橡皮护盾",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_eraser_guard.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8",
+    "exhaust": false
+  },
+  {
+    "id": "ck_bash",
+    "class_id": "crayon_knight",
+    "name": "涂鸦重击",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doodle_bonk.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      },
+      {
+        "op": "vulnerable",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害8 / 易伤2",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      },
+      {
+        "op": "vulnerable",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害10 / 易伤3",
+    "exhaust": false
+  },
+  {
+    "id": "ck_crosshatch",
+    "class_id": "crayon_knight",
+    "name": "十字排线",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_double_scribble.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "hits": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害4×2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6,
+        "hits": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害6×2",
+    "exhaust": false
+  },
+  {
+    "id": "ck_splinter",
+    "class_id": "crayon_knight",
+    "name": "断芯急刺",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_blood_crayon.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 2
+      },
+      {
+        "op": "damage",
+        "amount": 7
+      }
+    ],
+    "keywords": [],
+    "short_desc": "失去生命2 / 伤害7",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 1
+      },
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "失去生命1 / 伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "ck_smudge",
+    "class_id": "crayon_knight",
+    "name": "炭粉扬尘",
+    "type": "attack",
+    "rarity": "common",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_chalk_boom.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害8",
+    "exhaust": false
+  },
+  {
+    "id": "ck_brace",
+    "class_id": "crayon_knight",
+    "name": "抵桌支盾",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_iron_wall.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 7
+      },
+      {
+        "op": "next_draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡7 / 下回合额外抽1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 10
+      },
+      {
+        "op": "next_draw",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡10 / 下回合额外抽1",
+    "exhaust": false
+  },
+  {
+    "id": "ck_scrap",
+    "class_id": "crayon_knight",
+    "name": "废稿团",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_exhaust_burn.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "block",
+        "amount": 10
+      }
+    ],
+    "keywords": [],
+    "short_desc": "随机消耗手牌1 / 格挡10",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "block",
+        "amount": 14
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "随机消耗手牌1 / 格挡14",
+    "exhaust": false
+  },
+  {
+    "id": "ck_dent",
+    "class_id": "crayon_knight",
+    "name": "画个凹坑",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doodle_bonk.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 7,
+        "if_vulnerable_bonus": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害7，对易伤+4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9,
+        "if_vulnerable_bonus": 6
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害9，对易伤+6",
+    "exhaust": false
+  },
+  {
+    "id": "ck_stoke",
+    "class_id": "crayon_knight",
+    "name": "火苗勾边",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_flame_scribble.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "temp_strength",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "本回合力量3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "temp_strength",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "本回合力量5",
+    "exhaust": false
+  },
+  {
+    "id": "ck_shoulder",
+    "class_id": "crayon_knight",
+    "name": "肩撞画框",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_spiral_dash.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      },
+      {
+        "op": "block",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6 / 格挡4",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      },
+      {
+        "op": "block",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害8 / 格挡5",
+    "exhaust": false
+  },
+  {
+    "id": "ck_overdraw",
+    "class_id": "crayon_knight",
+    "name": "透支红墨",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_blood_crayon.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "lose_hp",
+        "amount": 3
+      },
+      {
+        "op": "energy",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "失去生命3 / 能量1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "lose_hp",
+        "amount": 3
+      },
+      {
+        "op": "energy",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "失去生命3 / 能量2",
+    "exhaust": true
+  },
+  {
+    "id": "ck_scuff",
+    "class_id": "crayon_knight",
+    "name": "磨钝笔尖",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_crayon_poke.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      },
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害5 / 虚弱1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "weak",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害7 / 虚弱2",
+    "exhaust": false
+  },
+  {
+    "id": "ck_bandage",
+    "class_id": "crayon_knight",
+    "name": "缠好创贴",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_tape_patch.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 6
+      },
+      {
+        "op": "heal",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "格挡6 / 回复2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      },
+      {
+        "op": "heal",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "格挡8 / 回复3",
+    "exhaust": true
+  },
+  {
+    "id": "ck_vent",
+    "class_id": "crayon_knight",
+    "name": "旧页生火",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_exhaust_burn.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "随机消耗手牌1 / 抽牌2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "exhaust_random",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "随机消耗手牌1 / 抽牌3",
+    "exhaust": false
+  },
+  {
+    "id": "ck_fortress",
+    "class_id": "crayon_knight",
+    "name": "盾面拓印",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_iron_wall.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 0,
+        "block_as_damage": true
+      }
+    ],
+    "keywords": [],
+    "short_desc": "造成等同格挡的伤害",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 0,
+        "block_as_damage": true
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "造成等同格挡的伤害",
+    "exhaust": false
+  },
+  {
+    "id": "ck_temper",
+    "class_id": "crayon_knight",
+    "name": "淬红笔锋",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_blood_crayon.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "rupture",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "自伤时力量1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "rupture",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "自伤时力量2",
+    "exhaust": false
+  },
+  {
+    "id": "ck_painproof",
+    "class_id": "crayon_knight",
+    "name": "贴纸甲片",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_tape_patch.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "feel_no_pain",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "消耗时格挡3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "feel_no_pain",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "消耗时格挡4",
+    "exhaust": false
+  },
+  {
+    "id": "ck_ribs",
+    "class_id": "crayon_knight",
+    "name": "硬壳素描",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_iron_wall.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "metallicize",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "硬壳3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "metallicize",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "硬壳4",
+    "exhaust": false
+  },
+  {
+    "id": "ck_windmill",
+    "class_id": "crayon_knight",
+    "name": "旋转笔盒",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_spiral_dash.png",
+    "cost": -1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5,
+        "x_times": true
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害5×X",
+    "upgraded_cost": -1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8,
+        "x_times": true
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害8×X",
+    "exhaust": false
+  },
+  {
+    "id": "ck_outline",
+    "class_id": "crayon_knight",
+    "name": "盾沿描线",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_eraser_guard.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 7
+      },
+      {
+        "op": "blur",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡7 / 保留格挡回合1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 10
+      },
+      {
+        "op": "blur",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡10 / 保留格挡回合1",
+    "exhaust": false
+  },
+  {
+    "id": "ck_emboss",
+    "class_id": "crayon_knight",
+    "name": "压花重拳",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_doodle_bonk.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 12,
+        "scale_strength": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害12，力量倍率3",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 16,
+        "scale_strength": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害16，力量倍率3",
+    "exhaust": false
+  },
+  {
+    "id": "ck_muscle",
+    "class_id": "crayon_knight",
+    "name": "大力蜡芯",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_crayon_boost.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "strength",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "力量2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "strength",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "力量3",
+    "exhaust": true
+  },
+  {
+    "id": "ck_etch",
+    "class_id": "crayon_knight",
+    "name": "百道刻痕",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_double_scribble.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5,
+        "per_strike": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害5，牌组每张基础打击+2",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6,
+        "per_strike": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害6，牌组每张基础打击+3",
+    "exhaust": false
+  },
+  {
+    "id": "ck_scrapbook",
+    "class_id": "crayon_knight",
+    "name": "废稿火炮",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_exhaust_burn.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6,
+        "per_exhaust": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6，每张已消耗牌+2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8,
+        "per_exhaust": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害8，每张已消耗牌+3",
+    "exhaust": false
+  },
+  {
+    "id": "ck_scorch",
+    "class_id": "crayon_knight",
+    "name": "烫红边角",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_flame_scribble.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      },
+      {
+        "op": "vulnerable",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害10 / 易伤1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 13
+      },
+      {
+        "op": "vulnerable",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害13 / 易伤2",
+    "exhaust": false
+  },
+  {
+    "id": "ck_laststand",
+    "class_id": "crayon_knight",
+    "name": "最后一页",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_blanket_fort.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "exhaust_hand",
+        "amount": 1
+      },
+      {
+        "op": "block",
+        "amount": 16
+      }
+    ],
+    "keywords": [],
+    "short_desc": "消耗全部手牌 / 格挡16",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "exhaust_hand",
+        "amount": 1
+      },
+      {
+        "op": "block",
+        "amount": 22
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "消耗全部手牌 / 格挡22",
+    "exhaust": false
+  },
+  {
+    "id": "ck_bunker",
+    "class_id": "crayon_knight",
+    "name": "蜡笔壁垒",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_iron_wall.png",
+    "cost": 3,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "barricade",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "持续保留格挡",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "barricade",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "持续保留格挡",
+    "exhaust": false
+  },
+  {
+    "id": "ck_inferno",
+    "class_id": "crayon_knight",
+    "name": "红芯化身",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_flame_scribble.png",
+    "cost": 3,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "demon_form",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "回合初力量2",
+    "upgraded_cost": 3,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "demon_form",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "回合初力量3",
+    "exhaust": false
+  },
+  {
+    "id": "ck_embrace",
+    "class_id": "crayon_knight",
+    "name": "灰烬新稿",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_exhaust_burn.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "dark_embrace",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "消耗时抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "dark_embrace",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "消耗时抽牌1",
+    "exhaust": false
+  },
+  {
+    "id": "ck_ram",
+    "class_id": "crayon_knight",
+    "name": "画架冲城",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_iron_wall.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "juggernaut",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "获得格挡时随机伤害5",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "juggernaut",
+        "amount": 7
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "获得格挡时随机伤害7",
+    "exhaust": false
+  },
+  {
+    "id": "ck_freehand",
+    "class_id": "crayon_knight",
+    "name": "忘形速写",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_quick_sketch.png",
+    "cost": 3,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "corruption",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "技能免费且消耗",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "corruption",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "技能免费且消耗",
+    "exhaust": false
+  },
+  {
+    "id": "ck_double",
+    "class_id": "crayon_knight",
+    "name": "双头蜡笔",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_double_scribble.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "double_tap",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "重演后续攻击数1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "double_tap",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "重演后续攻击数2",
+    "exhaust": false
+  },
+  {
+    "id": "ck_feast",
+    "class_id": "crayon_knight",
+    "name": "吞色巨口",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_blood_crayon.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 10,
+        "kill_max_hp": 3
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "伤害10，击杀加生命上限+3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 12,
+        "kill_max_hp": 4
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "伤害12，击杀加生命上限+4",
+    "exhaust": true
+  },
+  {
+    "id": "ck_siphon",
+    "class_id": "crayon_knight",
+    "name": "汲红",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_blood_crayon.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 8,
+        "lifesteal": true
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "伤害8，吸血",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 11,
+        "lifesteal": true
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "伤害11，吸血",
+    "exhaust": true
+  },
+  {
+    "id": "ck_flex",
+    "class_id": "crayon_knight",
+    "name": "折笔角力",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_crayon_boost.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "double_strength",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "力量翻倍",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "double_strength",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "力量翻倍",
+    "exhaust": true
+  }
+]

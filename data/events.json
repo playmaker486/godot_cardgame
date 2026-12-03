@@ -1,0 +1,751 @@
+[
+  {
+    "id": "seal_altar",
+    "title": "印章祭坛",
+    "acts": [
+      1
+    ],
+    "prompt": "两枚印章躺在沾满朝露的画板上。",
+    "options": [
+      {
+        "label": "盖上红印",
+        "hint": "失去 4 生命，为一张攻击牌附魔锋利",
+        "actions": [
+          {
+            "action": "lose_hp",
+            "amount": 4
+          },
+          {
+            "action": "enchant_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1,
+            "enchantment": "sharp",
+            "card_type": "attack"
+          }
+        ]
+      },
+      {
+        "label": "盖上绿印",
+        "hint": "支付 25 金币，为一张技能牌附魔灵巧",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 25
+          },
+          {
+            "action": "enchant_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1,
+            "enchantment": "nimble",
+            "card_type": "skill"
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "eraser_mouse",
+    "title": "橡皮田鼠",
+    "acts": [
+      1
+    ],
+    "prompt": "田鼠推出一块橡皮，等你翻开速写本。",
+    "options": [
+      {
+        "label": "擦掉一页",
+        "hint": "支付 30 金币，移除一张牌",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 30
+          },
+          {
+            "action": "remove_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "pocket_anvil",
+    "title": "口袋铁砧",
+    "acts": [
+      1
+    ],
+    "prompt": "小铁匠把铅笔尖摆在还温热的铁砧上。",
+    "options": [
+      {
+        "label": "亲手打磨",
+        "hint": "失去 5 生命，升级一张牌",
+        "actions": [
+          {
+            "action": "lose_hp",
+            "amount": 5
+          },
+          {
+            "action": "upgrade_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "请它代工",
+        "hint": "支付 40 金币，升级一张牌",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 40
+          },
+          {
+            "action": "upgrade_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "berry_patch",
+    "title": "野莓画摊",
+    "acts": [
+      1
+    ],
+    "prompt": "摊主把一篮草莓和一叠贴纸推到你面前。",
+    "options": [
+      {
+        "label": "尝颗草莓",
+        "hint": "回复 7 生命",
+        "actions": [
+          {
+            "action": "heal",
+            "amount": 7
+          }
+        ]
+      },
+      {
+        "label": "摘下带刺的贴纸",
+        "hint": "失去 7 生命，获得一枚随机普通遗物",
+        "actions": [
+          {
+            "action": "lose_hp",
+            "amount": 7
+          },
+          {
+            "action": "gain_relic",
+            "tier": "common",
+            "selection": "random",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "pigment_cart",
+    "title": "颜料推车",
+    "acts": [
+      1
+    ],
+    "prompt": "猫店主掀开推车的布帘，露出两排小瓶。",
+    "options": [
+      {
+        "label": "选蓝瓶",
+        "hint": "支付 18 金币，获得盾牌墨水",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 18
+          },
+          {
+            "action": "gain_potion",
+            "id": "shield_ink",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "选红瓶",
+        "hint": "支付 22 金币，获得烈焰颜料",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 22
+          },
+          {
+            "action": "gain_potion",
+            "id": "flame_paint",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "coin_spinner",
+    "title": "硬币陀螺",
+    "acts": [
+      1
+    ],
+    "prompt": "金色陀螺停在速写本画出的圆圈里。",
+    "options": [
+      {
+        "label": "转一次",
+        "hint": "支付 10 金币，等概率获得 30 或 0 金币",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 10
+          },
+          {
+            "action": "random_choice",
+            "outcomes": [
+              {
+                "weight": 1,
+                "actions": [
+                  {
+                    "action": "gain_gold",
+                    "amount": 30
+                  }
+                ]
+              },
+              {
+                "weight": 1,
+                "actions": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "honey_mirror",
+    "title": "蜂蜜镜纸",
+    "acts": [
+      2
+    ],
+    "prompt": "镜纸映出一张连笔迹都一模一样的牌。",
+    "options": [
+      {
+        "label": "压印镜像",
+        "hint": "支付 45 金币，复制一张牌",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 45
+          },
+          {
+            "action": "copy_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "folding_press",
+    "title": "折纸压机",
+    "acts": [
+      2
+    ],
+    "prompt": "压机出口冒出一角颜色陌生的卡纸。",
+    "options": [
+      {
+        "label": "送入一张牌",
+        "hint": "将一张牌变为随机本职业非初始牌",
+        "actions": [
+          {
+            "action": "transform_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1,
+            "reward_pool": "class",
+            "exclude_rarities": [
+              "starter"
+            ],
+            "exclude_original": true
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "wax_pharmacy",
+    "title": "蜂蜡药铺",
+    "acts": [
+      2
+    ],
+    "prompt": "药剂师从一排蜂蜡封口的瓶子里挑出两瓶。",
+    "options": [
+      {
+        "label": "换一瓶药",
+        "hint": "支付 25 金币，获得一瓶随机罕见药水",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 25
+          },
+          {
+            "action": "gain_potion",
+            "rarity": "uncommon",
+            "selection": "random",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "喝杯牛奶",
+        "hint": "支付 12 金币，回复 10 生命",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 12
+          },
+          {
+            "action": "heal",
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "staple_ambush",
+    "title": "订书钉伏兵",
+    "acts": [
+      2
+    ],
+    "prompt": "一只订书机巨兽把发亮的钱袋夹在齿间。",
+    "options": [
+      {
+        "label": "夺下钱袋",
+        "hint": "挑战本幕精英，胜利后额外获得 65 金币",
+        "actions": [
+          {
+            "action": "start_battle",
+            "pool": "elite_pool",
+            "biome": "current",
+            "on_victory": [
+              {
+                "action": "gain_gold",
+                "amount": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "honeycomb_archive",
+    "title": "蜂巢藏书室",
+    "acts": [
+      2
+    ],
+    "prompt": "两张带着蜂蜡书签的活页正等人装订。",
+    "options": [
+      {
+        "label": "夹上书签",
+        "hint": "支付 35 金币，为一张牌附魔定格",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 35
+          },
+          {
+            "action": "enchant_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1,
+            "enchantment": "steady"
+          }
+        ]
+      },
+      {
+        "label": "装订扉页",
+        "hint": "失去 6 生命，为一张牌附魔贴身",
+        "actions": [
+          {
+            "action": "lose_hp",
+            "amount": 6
+          },
+          {
+            "action": "enchant_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1,
+            "enchantment": "loyal"
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "ribbon_bridge",
+    "title": "丝带吊桥",
+    "acts": [
+      2
+    ],
+    "prompt": "丝带桥下挂着一枚被蜂群守护的贴纸。",
+    "options": [
+      {
+        "label": "滑下丝带",
+        "hint": "失去 10 生命，获得一枚随机罕见遗物",
+        "actions": [
+          {
+            "action": "lose_hp",
+            "amount": 10
+          },
+          {
+            "action": "gain_relic",
+            "tier": "uncommon",
+            "selection": "random",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "收回散币",
+        "hint": "获得 15 金币",
+        "actions": [
+          {
+            "action": "gain_gold",
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "gilded_frame",
+    "title": "镀金画框",
+    "acts": [
+      3
+    ],
+    "prompt": "空画框里落下一枚闪着星光的印章。",
+    "options": [
+      {
+        "label": "镶上星光",
+        "hint": "支付 40 金币，为一张牌附魔星光",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 40
+          },
+          {
+            "action": "enchant_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1,
+            "enchantment": "starlit"
+          }
+        ]
+      },
+      {
+        "label": "刮下金箔",
+        "hint": "获得 25 金币",
+        "actions": [
+          {
+            "action": "gain_gold",
+            "amount": 25
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "prism_workshop",
+    "title": "棱镜工坊",
+    "acts": [
+      3
+    ],
+    "prompt": "棱镜把一支画笔的影子分成两道。",
+    "options": [
+      {
+        "label": "留下重影",
+        "hint": "失去 9 生命，为一张牌附魔重演",
+        "actions": [
+          {
+            "action": "lose_hp",
+            "amount": 9
+          },
+          {
+            "action": "enchant_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1,
+            "enchantment": "replay"
+          }
+        ]
+      },
+      {
+        "label": "收拢光线",
+        "hint": "支付 45 金币，升级一张牌",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 45
+          },
+          {
+            "action": "upgrade_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "gallery_auction",
+    "title": "闭馆拍卖",
+    "acts": [
+      3
+    ],
+    "prompt": "戴着纸领结的拍卖师举起最后一件藏品。",
+    "options": [
+      {
+        "label": "买下藏品",
+        "hint": "支付 110 金币，获得一枚随机稀有遗物",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 110
+          },
+          {
+            "action": "gain_relic",
+            "tier": "rare",
+            "selection": "random",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "买下试色瓶",
+        "hint": "支付 40 金币，获得一瓶随机稀有药水",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 40
+          },
+          {
+            "action": "gain_potion",
+            "rarity": "rare",
+            "selection": "random",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "restorer_desk",
+    "title": "修复师的桌子",
+    "acts": [
+      3
+    ],
+    "prompt": "修复师用两根金线勾出速写本的新书脊。",
+    "options": [
+      {
+        "label": "缝牢书脊",
+        "hint": "支付 45 金币，最大生命 +8 并回复 8 生命",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 45
+          },
+          {
+            "action": "gain_max_hp",
+            "amount": 8
+          },
+          {
+            "action": "heal",
+            "amount": 8
+          }
+        ]
+      },
+      {
+        "label": "拆下旧页",
+        "hint": "支付 35 金币，移除一张牌",
+        "actions": [
+          {
+            "action": "spend_gold",
+            "amount": 35
+          },
+          {
+            "action": "remove_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "palette_duel",
+    "title": "调色盘决斗",
+    "acts": [
+      3
+    ],
+    "prompt": "调色盘大法师把一枚稀有贴纸放在擂台中央。",
+    "options": [
+      {
+        "label": "接受挑战",
+        "hint": "挑战本幕精英，胜利后额外获得一枚随机稀有遗物",
+        "actions": [
+          {
+            "action": "start_battle",
+            "pool": "elite_pool",
+            "biome": "current",
+            "on_victory": [
+              {
+                "action": "gain_relic",
+                "tier": "rare",
+                "selection": "random",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  },
+  {
+    "id": "last_portrait",
+    "title": "最后一幅肖像",
+    "acts": [
+      3
+    ],
+    "prompt": "未干的肖像伸出画笔，等你补上最后一笔。",
+    "options": [
+      {
+        "label": "添上金线",
+        "hint": "失去 8 生命，复制一张牌",
+        "actions": [
+          {
+            "action": "lose_hp",
+            "amount": 8
+          },
+          {
+            "action": "copy_card",
+            "pile": "deck",
+            "selection": "choose",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "label": "添上笑脸",
+        "hint": "回复 12 生命",
+        "actions": [
+          {
+            "action": "heal",
+            "amount": 12
+          }
+        ]
+      },
+      {
+        "label": "离开",
+        "hint": "无消耗，无收益",
+        "actions": []
+      }
+    ]
+  }
+]

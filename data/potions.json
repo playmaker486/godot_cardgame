@@ -1,0 +1,308 @@
+[
+  {
+    "id": "flame_paint",
+    "name": "烈焰颜料",
+    "rarity": "common",
+    "target": "enemy",
+    "color": "#F16649",
+    "short_desc": "对一名敌人造成 20 点伤害",
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "id": "shield_ink",
+    "name": "盾牌墨水",
+    "rarity": "common",
+    "target": "self",
+    "color": "#68ACCF",
+    "short_desc": "获得 12 格挡",
+    "effects": [
+      {
+        "op": "block",
+        "amount": 12
+      }
+    ]
+  },
+  {
+    "id": "muscle_crayon",
+    "name": "大力蜡笔",
+    "rarity": "common",
+    "target": "self",
+    "color": "#DF686E",
+    "short_desc": "获得 2 力量",
+    "effects": [
+      {
+        "op": "strength",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "id": "light_origami",
+    "name": "轻盈折纸",
+    "rarity": "common",
+    "target": "self",
+    "color": "#73BC93",
+    "short_desc": "获得 2 敏捷",
+    "effects": [
+      {
+        "op": "dexterity",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "id": "focus_wash",
+    "name": "专注彩水",
+    "rarity": "uncommon",
+    "target": "self",
+    "color": "#5CA4D5",
+    "short_desc": "获得 2 专注",
+    "effects": [
+      {
+        "op": "focus",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "id": "starlight_bottle",
+    "name": "星光瓶",
+    "rarity": "uncommon",
+    "target": "self",
+    "color": "#F5C763",
+    "short_desc": "获得 3 星辰",
+    "effects": [
+      {
+        "op": "stars",
+        "amount": 3
+      }
+    ]
+  },
+  {
+    "id": "puppet_glue",
+    "name": "手偶胶水",
+    "rarity": "uncommon",
+    "target": "self",
+    "color": "#BF99D7",
+    "short_desc": "召唤或强化幽灵手 12 生命",
+    "effects": [
+      {
+        "op": "summon",
+        "amount": 12
+      }
+    ]
+  },
+  {
+    "id": "doom_ink",
+    "name": "厄运墨汁",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "color": "#8C70B7",
+    "short_desc": "对一名敌人施加 16 层厄运",
+    "effects": [
+      {
+        "op": "doom",
+        "amount": 16
+      }
+    ]
+  },
+  {
+    "id": "poison_paint",
+    "name": "剧毒颜料",
+    "rarity": "common",
+    "target": "enemy",
+    "color": "#89B851",
+    "short_desc": "对一名敌人施加 6 层剧毒",
+    "effects": [
+      {
+        "op": "poison",
+        "amount": 6
+      }
+    ]
+  },
+  {
+    "id": "bubble_soda",
+    "name": "气泡苏打",
+    "rarity": "common",
+    "target": "self",
+    "color": "#79D6DF",
+    "short_desc": "获得 2 能量",
+    "effects": [
+      {
+        "op": "energy",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "id": "inspiration_tea",
+    "name": "灵感茶",
+    "rarity": "common",
+    "target": "self",
+    "color": "#D19D6B",
+    "short_desc": "抽 3 张牌",
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      }
+    ]
+  },
+  {
+    "id": "strawberry_fairy",
+    "name": "草莓仙子",
+    "rarity": "rare",
+    "target": "self",
+    "color": "#FA8BA0",
+    "short_desc": "致死时自动消耗，恢复至最大生命的 30%",
+    "effects": [
+      {
+        "op": "heal",
+        "trigger": "lethal_damage",
+        "automatic": true,
+        "consume": true,
+        "amount": 30,
+        "unit": "percent_max_hp"
+      }
+    ]
+  },
+  {
+    "id": "milk_bottle",
+    "name": "牛奶回血瓶",
+    "rarity": "common",
+    "target": "self",
+    "color": "#EFE4CF",
+    "short_desc": "回复 12 生命",
+    "effects": [
+      {
+        "op": "heal",
+        "amount": 12
+      }
+    ]
+  },
+  {
+    "id": "colorless_box",
+    "name": "无色盲盒",
+    "rarity": "uncommon",
+    "target": "self",
+    "color": "#B9AEC6",
+    "short_desc": "随机将 1 张无色牌加入手牌，本战费用为 0",
+    "effects": [
+      {
+        "op": "add_card",
+        "pool": "colorless",
+        "selection": "random",
+        "count": 1,
+        "pile": "hand",
+        "temp_zero_cost": true,
+        "duration": "combat",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "id": "sublime_brush",
+    "name": "升华画笔",
+    "rarity": "rare",
+    "target": "self",
+    "color": "#EABB57",
+    "short_desc": "本战升级当前所有手牌",
+    "effects": [
+      {
+        "op": "upgrade_hand",
+        "duration": "combat",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "id": "thorn_watercolor",
+    "name": "荆棘水彩",
+    "rarity": "uncommon",
+    "target": "self",
+    "color": "#559C79",
+    "short_desc": "获得 4 荆棘",
+    "effects": [
+      {
+        "op": "thorns",
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "id": "coin_paint",
+    "name": "金币颜料",
+    "rarity": "common",
+    "target": "self",
+    "color": "#E3AD45",
+    "short_desc": "获得 35 金币",
+    "effects": [
+      {
+        "op": "gain_gold",
+        "amount": 35
+      }
+    ]
+  },
+  {
+    "id": "redraw_potion",
+    "name": "重绘药水",
+    "rarity": "uncommon",
+    "target": "self",
+    "color": "#72B8BA",
+    "short_desc": "弃置任意张手牌，再抽等量的牌",
+    "effects": [
+      {
+        "op": "discard_hand",
+        "selection": "any",
+        "store_count": "discarded",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "per_discarded": true,
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "id": "copy_inkpad",
+    "name": "复写印泥",
+    "rarity": "rare",
+    "target": "self",
+    "color": "#C783BA",
+    "short_desc": "下一张牌额外结算 1 次",
+    "effects": [
+      {
+        "op": "echo_form",
+        "amount": 1,
+        "consume_on_play": true,
+        "duration": "next_card"
+      }
+    ]
+  },
+  {
+    "id": "hazy_spray",
+    "name": "迷糊喷雾",
+    "rarity": "rare",
+    "target": "all_enemies",
+    "color": "#AB9CCD",
+    "short_desc": "对全体敌人施加 3 层虚弱和 3 层易伤",
+    "effects": [
+      {
+        "op": "weak",
+        "amount": 3,
+        "aoe": true
+      },
+      {
+        "op": "vulnerable",
+        "amount": 3,
+        "aoe": true
+      }
+    ]
+  }
+]

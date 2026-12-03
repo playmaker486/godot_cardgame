@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "bb_strike",
+    "class_id": "block_bot",
+    "name": "积木直拳",
+    "type": "attack",
+    "rarity": "starter",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_robot_claw.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害9",
+    "exhaust": false
+  },
+  {
+    "id": "bb_defend",
+    "class_id": "block_bot",
+    "name": "合拢外壳",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_iron_wall.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 5
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡5",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 8
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡8",
+    "exhaust": false
+  },
+  {
+    "id": "bb_zap",
+    "class_id": "block_bot",
+    "name": "点亮灯泡",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_lightning.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "lightning"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "充能闪电×1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "lightning"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "充能闪电×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_dualcast",
+    "class_id": "block_bot",
+    "name": "双重激发",
+    "type": "skill",
+    "rarity": "starter",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_lightning.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "evoke",
+        "amount": 1,
+        "keep": true,
+        "times": 1
+      },
+      {
+        "op": "evoke",
+        "amount": 1,
+        "times": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "激发首球并保留×1 / 激发首球×1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "evoke",
+        "amount": 1,
+        "keep": true,
+        "times": 1
+      },
+      {
+        "op": "evoke",
+        "amount": 1,
+        "times": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "激发首球并保留×1 / 激发首球×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_claw",
+    "class_id": "block_bot",
+    "name": "蓝爪刻痕",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_robot_claw.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 3,
+        "claw_scale": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害3，本战爪击+2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 5,
+        "claw_scale": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害5，本战爪击+2",
+    "exhaust": false
+  },
+  {
+    "id": "bb_snowball",
+    "class_id": "block_bot",
+    "name": "雪球冲拳",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_orb_frost.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "frost"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6 / 充能冰晶×1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 9
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "frost"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害9 / 充能冰晶×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_static",
+    "class_id": "block_bot",
+    "name": "静电拍击",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_orb_lightning.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "lightning"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害7 / 充能闪电×1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "lightning"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害10 / 充能闪电×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_shade",
+    "class_id": "block_bot",
+    "name": "熄灯",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_dark.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "dark"
+      },
+      {
+        "op": "block",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "充能暗影×1 / 格挡2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "dark"
+      },
+      {
+        "op": "block",
+        "amount": 5
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "充能暗影×1 / 格挡5",
+    "exhaust": false
+  },
+  {
+    "id": "bb_sleeve",
+    "class_id": "block_bot",
+    "name": "绝缘套管",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_frost.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 6
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "frost"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "格挡6 / 充能冰晶×1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 9
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "frost"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "格挡9 / 充能冰晶×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_scan",
+    "class_id": "block_bot",
+    "name": "扫描草图",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_quick_sketch.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 2
+      },
+      {
+        "op": "block",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "抽牌2 / 格挡3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      },
+      {
+        "op": "block",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "抽牌3 / 格挡3",
+    "exhaust": false
+  },
+  {
+    "id": "bb_scrape",
+    "class_id": "block_bot",
+    "name": "钩爪回拉",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_robot_claw.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 5
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害5 / 抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 7
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害7 / 抽牌2",
+    "exhaust": false
+  },
+  {
+    "id": "bb_contact",
+    "class_id": "block_bot",
+    "name": "触点连击",
+    "type": "attack",
+    "rarity": "common",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_double_scribble.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 3,
+        "hits": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害3×3",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "hits": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害4×3",
+    "exhaust": false
+  },
+  {
+    "id": "bb_vent",
+    "class_id": "block_bot",
+    "name": "冷却风口",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_frost.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "frost"
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "充能冰晶×1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 2,
+        "orb": "frost"
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "充能冰晶×2",
+    "exhaust": true
+  },
+  {
+    "id": "bb_crank",
+    "class_id": "block_bot",
+    "name": "手摇发电",
+    "type": "skill",
+    "rarity": "common",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_plasma.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "next_energy",
+        "amount": 1
+      },
+      {
+        "op": "block",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "下回合能量1 / 格挡2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "next_energy",
+        "amount": 2
+      },
+      {
+        "op": "block",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "下回合能量2 / 格挡2",
+    "exhaust": false
+  },
+  {
+    "id": "bb_focus",
+    "class_id": "block_bot",
+    "name": "对准焦距",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_lightning.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "focus",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "专注2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "focus",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "专注3",
+    "exhaust": false
+  },
+  {
+    "id": "bb_rack",
+    "class_id": "block_bot",
+    "name": "插槽扩展",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_plasma.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "orb_slot",
+        "amount": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "球槽2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "orb_slot",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "球槽3",
+    "exhaust": false
+  },
+  {
+    "id": "bb_eject",
+    "class_id": "block_bot",
+    "name": "应急弹出",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_frost.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "evoke",
+        "amount": 2,
+        "times": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "激发首球×2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "evoke",
+        "amount": 2,
+        "times": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "激发首球×2",
+    "exhaust": false
+  },
+  {
+    "id": "bb_pulse",
+    "class_id": "block_bot",
+    "name": "脉冲列阵",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_orb_lightning.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "per_orb": 2
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害4，每球+2",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6,
+        "per_orb": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害6，每球+2",
+    "exhaust": false
+  },
+  {
+    "id": "bb_cell",
+    "class_id": "block_bot",
+    "name": "橙芯电池",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_plasma.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "plasma"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "充能能量×1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "plasma"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "充能能量×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_spectrum",
+    "class_id": "block_bot",
+    "name": "三色转轮",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_dark.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "lightning"
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "frost"
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "dark"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "充能闪电×1 / 充能冰晶×1 / 充能暗影×1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "lightning"
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "frost"
+      },
+      {
+        "op": "channel",
+        "amount": 1,
+        "orb": "dark"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "充能闪电×1 / 充能冰晶×1 / 充能暗影×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_snowpack",
+    "class_id": "block_bot",
+    "name": "双层冷藏",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_frost.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 2,
+        "orb": "frost"
+      },
+      {
+        "op": "draw",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "充能冰晶×2 / 抽牌1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 2,
+        "orb": "frost"
+      },
+      {
+        "op": "draw",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "充能冰晶×2 / 抽牌2",
+    "exhaust": false
+  },
+  {
+    "id": "bb_afterglow",
+    "class_id": "block_bot",
+    "name": "余辉放大",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_dark.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "evoke",
+        "amount": 1,
+        "keep": true,
+        "times": 1
+      }
+    ],
+    "keywords": [
+      "retain"
+    ],
+    "short_desc": "激发首球并保留×1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "evoke",
+        "amount": 1,
+        "keep": true,
+        "times": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "retain"
+    ],
+    "upgraded_short_desc": "激发首球并保留×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_weld",
+    "class_id": "block_bot",
+    "name": "装甲点焊",
+    "type": "power",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_iron_wall.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "metallicize",
+        "amount": 4
+      }
+    ],
+    "keywords": [],
+    "short_desc": "硬壳4",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "metallicize",
+        "amount": 6
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "硬壳6",
+    "exhaust": false
+  },
+  {
+    "id": "bb_buffer",
+    "class_id": "block_bot",
+    "name": "缓存抽屉",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_quick_sketch.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "next_draw",
+        "amount": 2
+      }
+    ],
+    "keywords": [
+      "retain"
+    ],
+    "short_desc": "下回合额外抽2",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "next_draw",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [
+      "retain"
+    ],
+    "upgraded_short_desc": "下回合额外抽3",
+    "exhaust": false
+  },
+  {
+    "id": "bb_overclock",
+    "class_id": "block_bot",
+    "name": "超频抓取",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_robot_claw.png",
+    "cost": 0,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "draw",
+        "amount": 3
+      },
+      {
+        "op": "lose_hp",
+        "amount": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "抽牌3 / 失去生命3",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "draw",
+        "amount": 4
+      },
+      {
+        "op": "lose_hp",
+        "amount": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "抽牌4 / 失去生命3",
+    "exhaust": false
+  },
+  {
+    "id": "bb_clamp",
+    "class_id": "block_bot",
+    "name": "绝缘夹",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_robot_claw.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 6
+      },
+      {
+        "op": "weak",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害6 / 虚弱1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 8
+      },
+      {
+        "op": "weak",
+        "amount": 2
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害8 / 虚弱2",
+    "exhaust": false
+  },
+  {
+    "id": "bb_shield",
+    "class_id": "block_bot",
+    "name": "磁力屏障",
+    "type": "skill",
+    "rarity": "uncommon",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_lightning.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "block",
+        "amount": 6
+      },
+      {
+        "op": "artifact",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "格挡6 / 护膜1",
+    "upgraded_cost": 1,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "block",
+        "amount": 9
+      },
+      {
+        "op": "artifact",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "格挡9 / 护膜1",
+    "exhaust": true
+  },
+  {
+    "id": "bb_avalanche",
+    "class_id": "block_bot",
+    "name": "冻层崩解",
+    "type": "attack",
+    "rarity": "uncommon",
+    "target": "all_enemies",
+    "art": "res://assets/art/cards/card_orb_frost.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 10
+      },
+      {
+        "op": "evoke",
+        "amount": 1,
+        "times": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "全敌：伤害10 / 激发首球×1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 14
+      },
+      {
+        "op": "evoke",
+        "amount": 1,
+        "times": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "全敌：伤害14 / 激发首球×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_echo",
+    "class_id": "block_bot",
+    "name": "回声电路",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_plasma.png",
+    "cost": 3,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "echo_form",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "每回合重演前几张1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "echo_form",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "每回合重演前几张1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_blackout",
+    "class_id": "block_bot",
+    "name": "暗幕降临",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_dark.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 2,
+        "orb": "dark"
+      },
+      {
+        "op": "evoke",
+        "amount": 1,
+        "times": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "充能暗影×2 / 激发首球×1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 3,
+        "orb": "dark"
+      },
+      {
+        "op": "evoke",
+        "amount": 1,
+        "times": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "充能暗影×3 / 激发首球×1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_thunder",
+    "class_id": "block_bot",
+    "name": "雷池",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_lightning.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "channel",
+        "amount": 3,
+        "orb": "lightning"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "充能闪电×3",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "channel",
+        "amount": 4,
+        "orb": "lightning"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "充能闪电×4",
+    "exhaust": false
+  },
+  {
+    "id": "bb_reactor",
+    "class_id": "block_bot",
+    "name": "红芯反应堆",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_plasma.png",
+    "cost": 3,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "turn_energy",
+        "amount": 1
+      }
+    ],
+    "keywords": [],
+    "short_desc": "每回合额外能量1",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "turn_energy",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "每回合额外能量1",
+    "exhaust": false
+  },
+  {
+    "id": "bb_icehouse",
+    "class_id": "block_bot",
+    "name": "冰晶仓室",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_frost.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "orb_slot",
+        "amount": 1
+      },
+      {
+        "op": "channel",
+        "amount": 3,
+        "orb": "frost"
+      }
+    ],
+    "keywords": [],
+    "short_desc": "球槽1 / 充能冰晶×3",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "orb_slot",
+        "amount": 1
+      },
+      {
+        "op": "channel",
+        "amount": 4,
+        "orb": "frost"
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "球槽1 / 充能冰晶×4",
+    "exhaust": false
+  },
+  {
+    "id": "bb_lathe",
+    "class_id": "block_bot",
+    "name": "车床旋爪",
+    "type": "attack",
+    "rarity": "rare",
+    "target": "enemy",
+    "art": "res://assets/art/cards/card_robot_claw.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "damage",
+        "amount": 4,
+        "hits": 3,
+        "claw_scale": 3
+      }
+    ],
+    "keywords": [],
+    "short_desc": "伤害4×3，本战爪击+3",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "damage",
+        "amount": 6,
+        "hits": 3,
+        "claw_scale": 3
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "伤害6×3，本战爪击+3",
+    "exhaust": false
+  },
+  {
+    "id": "bb_lens",
+    "class_id": "block_bot",
+    "name": "棱镜目镜",
+    "type": "power",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_dark.png",
+    "cost": 2,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "focus",
+        "amount": 3
+      }
+    ],
+    "keywords": [
+      "ethereal"
+    ],
+    "short_desc": "专注3",
+    "upgraded_cost": 2,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "focus",
+        "amount": 4
+      }
+    ],
+    "upgraded_keywords": [],
+    "upgraded_short_desc": "专注4",
+    "exhaust": false
+  },
+  {
+    "id": "bb_reboot",
+    "class_id": "block_bot",
+    "name": "整机重启",
+    "type": "skill",
+    "rarity": "rare",
+    "target": "self",
+    "art": "res://assets/art/cards/card_orb_plasma.png",
+    "cost": 1,
+    "star_cost": 0,
+    "effects": [
+      {
+        "op": "discard_hand",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 5
+      },
+      {
+        "op": "energy",
+        "amount": 1
+      }
+    ],
+    "keywords": [
+      "exhaust"
+    ],
+    "short_desc": "弃光手牌 / 抽牌5 / 能量1",
+    "upgraded_cost": 0,
+    "upgraded_star_cost": 0,
+    "upgraded_effects": [
+      {
+        "op": "discard_hand",
+        "amount": 1
+      },
+      {
+        "op": "draw",
+        "amount": 5
+      },
+      {
+        "op": "energy",
+        "amount": 1
+      }
+    ],
+    "upgraded_keywords": [
+      "exhaust"
+    ],
+    "upgraded_short_desc": "弃光手牌 / 抽牌5 / 能量1",
+    "exhaust": true
+  }
+]
